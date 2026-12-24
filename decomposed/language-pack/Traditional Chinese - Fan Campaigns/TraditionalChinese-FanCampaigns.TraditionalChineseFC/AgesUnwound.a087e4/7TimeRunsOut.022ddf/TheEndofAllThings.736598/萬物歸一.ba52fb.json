@@ -1,12 +1,12 @@
 {
-  "CardID": 9222514,
+  "CardID": 3348901,
   "CustomDeck": {
-    "92225": {
+    "33489": {
       "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17071094106154390606/E02E466FDF9F8A992B77D7362C7A9B4C33F40D1D/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18186318055417604991/4FFB621D0AD977BCF6886D150CFDD9294E38ABCC/",
-      "NumHeight": 4,
-      "NumWidth": 6,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18326402721213660795/62F0C8558D1A74480EF17669F46EC8133C6FFD52/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14320325292643802395/00E72054CED6455B6EA36692E5EFBE8D2E1FD42A/",
+      "NumHeight": 1,
+      "NumWidth": 2,
       "Type": 0,
       "UniqueBack": true
     }
