@@ -1,0 +1,24 @@
+{
+  "CardID": 3358501,
+  "CustomDeck": {
+    "33585": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15026156109829446321/5426D4A0470B7988D590BC30A43873E854A124DE/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14283447381387874673/BA9C41975865833F73A59865FCF2FE0B56661FB8/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"1d584126-1a82-4239-9085-1f66d6424e3d\"}",
+  "GUID": "e00012",
+  "Name": "Card",
+  "Nickname": "力量試煉",
+  "SidewaysCard": true,
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

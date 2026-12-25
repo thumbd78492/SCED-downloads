@@ -1,0 +1,22 @@
+{
+  "CardID": 3359605,
+  "CustomDeck": {
+    "33596": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12779455592717401817/B5CB7BD63146C65E7E41F643C0D720A1A0CAAE6D/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"0f94d4aa-0e46-44c9-b720-a1af77ad5298\"}",
+  "GUID": "f02d8f",
+  "Name": "Card",
+  "Nickname": "烏夫哈什的信徒",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

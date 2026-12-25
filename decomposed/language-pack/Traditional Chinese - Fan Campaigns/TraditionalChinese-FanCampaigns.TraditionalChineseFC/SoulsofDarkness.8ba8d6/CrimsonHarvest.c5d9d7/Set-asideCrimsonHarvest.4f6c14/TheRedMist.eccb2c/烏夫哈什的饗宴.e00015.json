@@ -1,0 +1,22 @@
+{
+  "CardID": 3360100,
+  "CustomDeck": {
+    "33601": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13949729834482500101/5622B59B579BDE51BC7B8F632DF236059F35A95F/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"eebd1639-c90a-4d81-bcd3-2b24b86a1c52\"}",
+  "GUID": "e00015",
+  "Name": "Card",
+  "Nickname": "烏夫哈什的饗宴",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

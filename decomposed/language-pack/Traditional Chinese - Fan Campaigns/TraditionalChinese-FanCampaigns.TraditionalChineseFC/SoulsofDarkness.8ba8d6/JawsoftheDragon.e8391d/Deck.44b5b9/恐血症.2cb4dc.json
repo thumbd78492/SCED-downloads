@@ -1,0 +1,22 @@
+{
+  "CardID": 3362903,
+  "CustomDeck": {
+    "33629": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10136694865102667062/F2146CC24F4F5F58009082F284458AE915E053F0/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"b8db14b4-331c-4bab-8ace-8775b920cab6\"}",
+  "GUID": "2cb4dc",
+  "Name": "Card",
+  "Nickname": "恐血症",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

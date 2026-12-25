@@ -1,0 +1,23 @@
+{
+  "CardID": 3363900,
+  "CustomDeck": {
+    "33639": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10443046449690837288/66036622A4F6D50D56690920025AF870C123C353/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10228504961326911814/8FD8BDE98A0341F65050819ECFB51D4E483E9AD7/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"aa44a133-d8bb-4959-b39a-a1668fd5364f\"}",
+  "GUID": "e00045",
+  "Name": "Card",
+  "Nickname": "德拉加內斯庫聖堂",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

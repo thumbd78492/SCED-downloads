@@ -1,0 +1,23 @@
+{
+  "CardID": 3365102,
+  "CustomDeck": {
+    "33651": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11834771459174337033/7F161AF4A065F051612F6615B891F9302C35BE99/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14019753934099234542/DE879C7A19C5A7585193F352F78E9A7E6A67EE20/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"9db24041-a896-4232-b4f0-1fd51533489f\"}",
+  "GUID": "e0003f",
+  "Name": "Card",
+  "Nickname": "暗巷",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

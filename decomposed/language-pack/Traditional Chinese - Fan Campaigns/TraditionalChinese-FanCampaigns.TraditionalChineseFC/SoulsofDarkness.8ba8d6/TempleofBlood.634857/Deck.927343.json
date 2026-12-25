@@ -1,0 +1,79 @@
+{
+  "ContainedObjects_order": [
+    "鮮血奧秘.5f671c",
+    "黑暗窺視.e00027",
+    "力量使人腐化.fab7da",
+    "危險道路.53746a",
+    "凝血恐懼.e7e6a3",
+    "烏夫哈什的風暴.bf22e7",
+    "烏夫哈什的異教徒.e00038",
+    "貪得無厭的邪惡.bdd1d7",
+    "誘惑.407ec6",
+    "烏夫哈什的風暴.f9b2a7",
+    "黑暗窺視.e00029",
+    "滑行暗影.1deebe",
+    "血月.e00025",
+    "烏夫哈什的信徒.e0003a",
+    "血月.e00026",
+    "凝血恐懼.9a7ac7",
+    "危險道路.e00002",
+    "烏夫哈什的異教徒.e00039",
+    "烏夫哈什的異教徒.e00037",
+    "滑行暗影.704f70",
+    "貪得無厭的邪惡.308318",
+    "誘惑.e00004",
+    "鮮血奧秘.e00001"
+  ],
+  "ContainedObjects_path": "Deck.927343",
+  "CustomDeck": {
+    "33657": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10618738207360771622/3A5652D8552CAE30494E09AEC47694337495C087/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    },
+    "33658": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18311641672513182590/C6B34D5E233ED99F719FEA5B2A8EA17E3DA90A6E/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3365804,
+    3365805,
+    3365701,
+    3365702,
+    3365700,
+    3365800,
+    3365705,
+    3365803,
+    3365802,
+    3365800,
+    3365805,
+    3365703,
+    3365801,
+    3365704,
+    3365801,
+    3365700,
+    3365702,
+    3365705,
+    3365705,
+    3365703,
+    3365803,
+    3365802,
+    3365804
+  ],
+  "GUID": "927343",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

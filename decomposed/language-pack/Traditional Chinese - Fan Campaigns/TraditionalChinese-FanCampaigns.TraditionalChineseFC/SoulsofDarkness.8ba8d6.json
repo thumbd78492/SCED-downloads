@@ -1,0 +1,40 @@
+{
+  "ContainedObjects_order": [
+    "FeastofFlesh.41275b",
+    "PaidinBlood.61ff38",
+    "TempleofBlood.634857",
+    "ThirstEternal.a2f0eb",
+    "CrimsonHarvest.c5d9d7",
+    "SoulsofDarkness-CampaignGuide.de8a3b",
+    "鮮血之力.e00001",
+    "JawsoftheDragon.e8391d",
+    "UnhallowedOath.f2990d",
+    "AstralDreams.f5905f"
+  ],
+  "ContainedObjects_path": "SoulsofDarkness.8ba8d6",
+  "CustomMesh": {
+    "CustomShader": {
+      "FresnelStrength": 0.0,
+      "SpecularColor": {
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "SpecularIntensity": 0.0,
+      "SpecularSharpness": 2.0
+    },
+    "DiffuseURL": "https://i.ibb.co/xFjzTpf/campaign-box.png",
+    "MaterialIndex": 3,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/62583916778515319/BA9B5F07A4C9F98AF759B0F13C31EC9B2A4D2E49/",
+    "TypeIndex": 6
+  },
+  "GUID": "8ba8d6",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Souls of Darkness",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 0.14,
+    "scaleZ": 1
+  }
+}

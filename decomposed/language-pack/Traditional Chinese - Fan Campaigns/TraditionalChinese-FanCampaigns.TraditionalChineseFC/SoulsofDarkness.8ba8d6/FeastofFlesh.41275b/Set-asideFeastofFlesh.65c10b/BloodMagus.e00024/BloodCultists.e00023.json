@@ -1,0 +1,34 @@
+{
+  "ContainedObjects_order": [
+    "伊凡·博泰扎圖.e0001e",
+    "朱利安·費爾柴爾德.e0001f",
+    "潔拉汀·希根波瑟姆.e00020",
+    "伊芙琳·希根波瑟姆.e00021"
+  ],
+  "ContainedObjects_path": "BloodCultists.e00023",
+  "CustomDeck": {
+    "33616": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14347997502989204048/4F731C9F8F9145EC6FA47A2F90419F6AEA82A3D9/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3361600,
+    3361602,
+    3361603,
+    3361601
+  ],
+  "GUID": "e00023",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Blood Cultists",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

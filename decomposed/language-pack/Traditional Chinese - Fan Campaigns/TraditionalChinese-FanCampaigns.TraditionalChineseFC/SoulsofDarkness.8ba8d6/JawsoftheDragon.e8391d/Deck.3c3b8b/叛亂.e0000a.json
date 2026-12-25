@@ -1,0 +1,23 @@
+{
+  "CardID": 3362701,
+  "CustomDeck": {
+    "33627": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11484696662356463810/2B803228342A3713BFB94A597D2C72D3AF4C94A1/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15761931311001490892/346A3F38643EEFD3F0EFAE5FE33095D434E73BE7/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"05f12edf-d66a-481b-9de9-477325fbf1fa\"}",
+  "GUID": "e0000a",
+  "Name": "Card",
+  "Nickname": "叛亂",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

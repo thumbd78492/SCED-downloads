@@ -1,0 +1,23 @@
+{
+  "CardID": 3358800,
+  "CustomDeck": {
+    "33588": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10792607518600320906/C6F016E4AEEE004CEBF6A93E7FE62102AAC89B0B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12323532299304910526/18BB36AC818F18C3145880F2715C67721DCA089A/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"00982c46-b4bd-4678-b818-2269f8c011d8\"}",
+  "GUID": "e00054",
+  "Name": "Card",
+  "Nickname": "星界之河",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

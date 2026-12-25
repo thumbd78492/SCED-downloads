@@ -1,0 +1,23 @@
+{
+  "CardID": 3360400,
+  "CustomDeck": {
+    "33604": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13614245051406136069/EE3C089C90C830913A1BA2FCFB1B5466E27D3D5A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12109007085079742091/C663E1A315677A2FCD6CF371A10A5C3F9A5A3931/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"147b0962-462f-4d4b-80b0-ac0f4a54e8e3\"}",
+  "GUID": "e00034",
+  "Name": "Card",
+  "Nickname": "聖焰庇護所",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

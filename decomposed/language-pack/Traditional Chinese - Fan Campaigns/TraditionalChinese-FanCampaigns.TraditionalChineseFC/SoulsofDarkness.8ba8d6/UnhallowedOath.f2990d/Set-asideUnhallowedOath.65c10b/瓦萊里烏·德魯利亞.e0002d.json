@@ -1,0 +1,23 @@
+{
+  "CardID": 3370401,
+  "CustomDeck": {
+    "33704": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15060291267789386934/6955C06DFDDFB5598E704D123964F929E587FC7A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16118763283541673947/DE578FDD7C922788F7669B5AEA0348699E1132CE/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"96ac6660-fd80-4bd2-966e-acda5f8706a8\"}",
+  "GUID": "e0002d",
+  "Name": "Card",
+  "Nickname": "瓦萊里烏·德魯利亞",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

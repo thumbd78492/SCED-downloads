@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "沙龍.e00049",
+    "皇家套房.e00048",
+    "德拉加內斯庫寶庫.e00046"
+  ],
+  "ContainedObjects_path": "Deck.915675",
+  "CustomDeck": {
+    "33633": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17054487037562738482/1D2715DBEF6BE572CA48CDD5D1AA8C9E8F4FDA58/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18207138882818516002/0E6591F95FFE1B6521C982DD1E474946EC6913FD/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3363301,
+    3363302,
+    3363300
+  ],
+  "GUID": "915675",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

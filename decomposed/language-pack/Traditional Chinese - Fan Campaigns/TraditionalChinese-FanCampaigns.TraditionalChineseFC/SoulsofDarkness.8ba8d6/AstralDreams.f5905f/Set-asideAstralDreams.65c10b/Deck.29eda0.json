@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "美德之路.e00010",
+    "美德之路.1a03a9",
+    "美德之路.7f4245",
+    "美德之路.9d9620"
+  ],
+  "ContainedObjects_path": "Deck.29eda0",
+  "CustomDeck": {
+    "33582": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10119527567407083412/0422477DE63AA0C212044FA9207DCE91592403BD/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3358200,
+    3358200,
+    3358200,
+    3358200
+  ],
+  "GUID": "29eda0",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

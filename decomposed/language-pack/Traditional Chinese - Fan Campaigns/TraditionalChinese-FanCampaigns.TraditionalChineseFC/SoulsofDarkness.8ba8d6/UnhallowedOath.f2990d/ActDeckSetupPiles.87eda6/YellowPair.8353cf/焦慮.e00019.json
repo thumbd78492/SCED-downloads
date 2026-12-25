@@ -1,0 +1,23 @@
+{
+  "CardID": 3369500,
+  "CustomDeck": {
+    "33695": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16067043881114990073/295499CFF344F7FC57409F95CFE0022EE61ACC2E/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12503860601447056754/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"3b2b02ba-bb97-46fc-8bd9-ae139ac63d3b\"}",
+  "GUID": "e00019",
+  "Name": "Card",
+  "Nickname": "焦慮",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

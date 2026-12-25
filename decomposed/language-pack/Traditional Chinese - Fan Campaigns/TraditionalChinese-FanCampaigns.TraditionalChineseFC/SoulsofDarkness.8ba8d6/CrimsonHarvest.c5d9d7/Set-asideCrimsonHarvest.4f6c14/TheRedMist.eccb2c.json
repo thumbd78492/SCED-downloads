@@ -1,0 +1,40 @@
+{
+  "ContainedObjects_order": [
+    "背誓者密黨.1e1788",
+    "烏夫哈什的饗宴.e00017",
+    "烏夫哈什的饗宴.e00015",
+    "紅霧.d23e5b",
+    "紅霧.e00011",
+    "紅霧.e00012",
+    "紅霧.e00010"
+  ],
+  "ContainedObjects_path": "TheRedMist.eccb2c",
+  "CustomDeck": {
+    "33601": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13949729834482500101/5622B59B579BDE51BC7B8F632DF236059F35A95F/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3360102,
+    3360100,
+    3360100,
+    3360101,
+    3360101,
+    3360101,
+    3360101
+  ],
+  "GUID": "eccb2c",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "The Red Mist",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

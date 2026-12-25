@@ -1,0 +1,23 @@
+{
+  "CardID": 3361303,
+  "CustomDeck": {
+    "33613": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14872846186581125252/77D1CF90A866BF57DFEE0EAD349D7A634D7F3862/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15701147195934716551/A64C54E4AEA5E167F694B2AC9B0FB591ADEDC515/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"dc7846a5-870b-4c7c-8802-fb52a822a1f4\"}",
+  "GUID": "e0005f",
+  "Name": "Card",
+  "Nickname": "孤兒院",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

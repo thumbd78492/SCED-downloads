@@ -1,0 +1,23 @@
+{
+  "CardID": 3369001,
+  "CustomDeck": {
+    "33690": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16927918141523167895/B97833CC3B2F097D95C2530BBE27017B462724E5/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15361874079627191065/632E8155683D0856294D01D6C11FEF2A610C0CCC/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"47a14676-7124-4b3e-b2ed-4ba5d45d4b34\"}",
+  "GUID": "e00006",
+  "Name": "Card",
+  "Nickname": "聖杯王牌",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "殺人了！.61c364",
+    "第二次喊價！.e00003",
+    "第一次喊價！.2fbe82"
+  ],
+  "ContainedObjects_path": "Agenda.12cc01",
+  "CustomDeck": {
+    "33643": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11130672497268884797/21FDA756B1D22FC6B67BDECF7FD102B2EA77F630/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10716658054007858350/C1D3E0580E1C5FD84C1A97D0BD8860DE93622F38/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3364300,
+    3364302,
+    3364301
+  ],
+  "GUID": "12cc01",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Agenda",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

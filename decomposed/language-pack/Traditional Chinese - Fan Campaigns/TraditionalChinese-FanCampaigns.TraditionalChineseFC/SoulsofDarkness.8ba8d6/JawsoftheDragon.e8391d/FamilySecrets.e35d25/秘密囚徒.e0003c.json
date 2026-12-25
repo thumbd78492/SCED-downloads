@@ -1,0 +1,23 @@
+{
+  "CardID": 3363401,
+  "CustomDeck": {
+    "33634": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/BmpntJG.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10989407700045825474/27EDCF7CFBCE61683929CDF2D8C49BAFD5AEA790/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"6f871a42-1c48-47ff-b9b3-4dbc04a5f264\"}",
+  "GUID": "e0003c",
+  "Name": "Card",
+  "Nickname": "秘密囚徒",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

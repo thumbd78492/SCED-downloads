@@ -1,0 +1,23 @@
+{
+  "CardID": 3361400,
+  "CustomDeck": {
+    "33614": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/H3iEZxa.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15743590611374410714/42E406E36E0159E2CC33F526E0EB7C880A906351/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"f9763586-138f-4a2f-b826-f7f446ece53d\"}",
+  "GUID": "e00018",
+  "Name": "Card",
+  "Nickname": "血魔法",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

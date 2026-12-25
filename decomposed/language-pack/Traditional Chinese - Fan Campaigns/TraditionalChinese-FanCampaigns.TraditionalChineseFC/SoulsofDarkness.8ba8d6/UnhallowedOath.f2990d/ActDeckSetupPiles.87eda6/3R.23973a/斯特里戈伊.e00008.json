@@ -1,0 +1,23 @@
+{
+  "CardID": 3368400,
+  "CustomDeck": {
+    "33684": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16517677963128112520/AE378C7632F3746C36FD9139828CBB6F18F92CCA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11495183321321452219/7DAACCC388ADC9C870607661D59F85A4B25E5675/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"6c7b0b10-e835-4485-82de-53d7d4e3ec7d\"}",
+  "GUID": "e00008",
+  "Name": "Card",
+  "Nickname": "斯特里戈伊",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

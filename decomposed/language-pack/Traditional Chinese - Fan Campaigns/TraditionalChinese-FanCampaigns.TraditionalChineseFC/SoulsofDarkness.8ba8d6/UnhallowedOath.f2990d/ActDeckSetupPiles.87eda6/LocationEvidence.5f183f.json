@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "聖杯王牌.e00006",
+    "坦率.e0000e"
+  ],
+  "ContainedObjects_path": "LocationEvidence.5f183f",
+  "CustomDeck": {
+    "33690": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16927918141523167895/B97833CC3B2F097D95C2530BBE27017B462724E5/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15361874079627191065/632E8155683D0856294D01D6C11FEF2A610C0CCC/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3369001,
+    3369000
+  ],
+  "GUID": "5f183f",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Location Evidence",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

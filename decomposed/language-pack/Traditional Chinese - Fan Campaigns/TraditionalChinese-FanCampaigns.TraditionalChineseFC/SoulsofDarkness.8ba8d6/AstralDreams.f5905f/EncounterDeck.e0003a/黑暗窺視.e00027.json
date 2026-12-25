@@ -1,0 +1,22 @@
+{
+  "CardID": 3358008,
+  "CustomDeck": {
+    "33580": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12793286452070953063/D0785AF692627D4797C138BA29AEEB85C776841B/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"19b584cc-972f-4dc9-92f5-34c05fd21b6f\"}",
+  "GUID": "e00027",
+  "Name": "Card",
+  "Nickname": "黑暗窺視",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

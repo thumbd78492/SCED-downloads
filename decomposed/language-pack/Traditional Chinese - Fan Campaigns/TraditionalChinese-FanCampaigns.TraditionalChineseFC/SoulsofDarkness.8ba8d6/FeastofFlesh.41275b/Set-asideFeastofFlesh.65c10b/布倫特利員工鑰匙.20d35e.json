@@ -1,0 +1,23 @@
+{
+  "CardID": 3362100,
+  "CustomDeck": {
+    "33621": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/EcbhVuh.jpg/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9691562873919248060/DF8B4634AA849E039E93EE7D1DEE9879851918FF/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"fb07c268-a344-4f2c-a211-03b1e04c50d6\"}",
+  "GUID": "20d35e",
+  "Name": "Card",
+  "Nickname": "布倫特利員工鑰匙",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3367001,
+  "CustomDeck": {
+    "33670": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12791195573981101484/42F6372E603557D1F796698D5D2FA6851F5AE68A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14755294915640879155/667AE6A45C84A3C04BA377E1C1C2D5EF04336F97/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"219c4554-13b2-4cf0-a062-9090b5a744f4\"}",
+  "GUID": "d5d4d9",
+  "Name": "Card",
+  "Nickname": "伊斯",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

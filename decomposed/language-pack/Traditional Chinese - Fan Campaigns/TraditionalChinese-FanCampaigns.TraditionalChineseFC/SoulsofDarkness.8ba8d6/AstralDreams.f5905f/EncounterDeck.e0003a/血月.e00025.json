@@ -1,0 +1,22 @@
+{
+  "CardID": 3358005,
+  "CustomDeck": {
+    "33580": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12793286452070953063/D0785AF692627D4797C138BA29AEEB85C776841B/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"dda19ffa-4534-40d7-903b-73c2e129107c\"}",
+  "GUID": "e00025",
+  "Name": "Card",
+  "Nickname": "血月",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

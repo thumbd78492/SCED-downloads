@@ -1,0 +1,22 @@
+{
+  "CardID": 3364604,
+  "CustomDeck": {
+    "33646": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9372580632406367568/B349225AB6170A073377CCF6E933C901526308BA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"dea5a4f9-3e5d-47a7-9de7-5bf2c3217c7c\"}",
+  "GUID": "8065d6",
+  "Name": "Card",
+  "Nickname": "布倫特利保安",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

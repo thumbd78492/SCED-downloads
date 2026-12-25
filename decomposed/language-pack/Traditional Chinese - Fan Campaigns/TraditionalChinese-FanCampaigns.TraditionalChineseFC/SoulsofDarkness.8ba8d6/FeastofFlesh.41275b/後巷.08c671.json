@@ -1,0 +1,23 @@
+{
+  "CardID": 3362401,
+  "CustomDeck": {
+    "33624": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16012287237050540847/350B0C36B66A429C4286948861DD598F2375BFD2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13804727629003653423/3ACA0154DEC1A44A1A0166DD704E5E1D89CBEC34/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"27fa0a0e-9a0e-4063-b966-12a14c686a70\"}",
+  "GUID": "08c671",
+  "Name": "Card",
+  "Nickname": "後巷",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

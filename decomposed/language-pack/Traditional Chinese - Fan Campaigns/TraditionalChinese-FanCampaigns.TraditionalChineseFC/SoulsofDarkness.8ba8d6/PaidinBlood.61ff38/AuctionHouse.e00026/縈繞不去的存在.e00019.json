@@ -1,0 +1,22 @@
+{
+  "CardID": 3364703,
+  "CustomDeck": {
+    "33647": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13980206336637236002/6B5055E159C54222934332F7E60BA3A6B365693D/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"07ffa335-b4d9-41ef-8010-e48af2bb024b\"}",
+  "GUID": "e00019",
+  "Name": "Card",
+  "Nickname": "縈繞不去的存在",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

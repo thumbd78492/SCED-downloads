@@ -1,0 +1,22 @@
+{
+  "CardID": 3365703,
+  "CustomDeck": {
+    "33657": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10618738207360771622/3A5652D8552CAE30494E09AEC47694337495C087/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"cdcd3139-c25d-4189-bd0e-605822bafef1\"}",
+  "GUID": "704f70",
+  "Name": "Card",
+  "Nickname": "滑行暗影",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

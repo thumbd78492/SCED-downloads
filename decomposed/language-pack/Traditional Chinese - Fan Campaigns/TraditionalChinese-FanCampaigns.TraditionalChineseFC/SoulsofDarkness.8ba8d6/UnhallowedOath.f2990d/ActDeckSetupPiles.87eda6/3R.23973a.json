@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "斯特里戈伊.e00008",
+    "神聖沉思錄.e00007",
+    "美德試煉.e00006"
+  ],
+  "ContainedObjects_path": "3R.23973a",
+  "CustomDeck": {
+    "33684": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16517677963128112520/AE378C7632F3746C36FD9139828CBB6F18F92CCA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11495183321321452219/7DAACCC388ADC9C870607661D59F85A4B25E5675/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3368400,
+    3368401,
+    3368402
+  ],
+  "GUID": "23973a",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "3R",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

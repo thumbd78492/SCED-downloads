@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "場景牌庫底部蓋卡.917e8a",
+    "場景牌庫底部蓋卡.2d577c"
+  ],
+  "ContainedObjects_path": "ActDeck.d2d291",
+  "CustomDeck": {
+    "33689": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16918446157318876708/D89FB187700892AC132626DA52F999B3F872F257/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14387242894616212534/B5436CB5FDFA8DDBE48CFF545BAB61B7E26F1ECB/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3368900,
+    3368900
+  ],
+  "GUID": "d2d291",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Act Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

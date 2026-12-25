@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "血魔法.69f20e",
+    "他們知道了！.bab880",
+    "善後小組.3180b1"
+  ],
+  "ContainedObjects_path": "Deck.d36cb9",
+  "CustomDeck": {
+    "33609": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15993974824205193243/61170F5485C33450A5FF7CD47BE9B198A2521E59/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17628807986341214336/4F86D342E01B92CDF555AB9348907E3D9955D578/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3360902,
+    3360900,
+    3360901
+  ],
+  "GUID": "d36cb9",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7143843,
+    "scaleY": 1,
+    "scaleZ": 0.7143843
+  }
+}

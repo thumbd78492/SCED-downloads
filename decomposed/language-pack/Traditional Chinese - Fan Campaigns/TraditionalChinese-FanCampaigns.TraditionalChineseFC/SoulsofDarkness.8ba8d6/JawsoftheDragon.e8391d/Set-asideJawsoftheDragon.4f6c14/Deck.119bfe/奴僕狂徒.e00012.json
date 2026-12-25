@@ -1,0 +1,22 @@
+{
+  "CardID": 3363501,
+  "CustomDeck": {
+    "33635": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15989834231581203024/ECE4CCB99C2F94A67EA89319D85D96D949F84FE3/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"120beec2-7266-43c9-989d-85223c8a909f\"}",
+  "GUID": "e00012",
+  "Name": "Card",
+  "Nickname": "奴僕狂徒",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

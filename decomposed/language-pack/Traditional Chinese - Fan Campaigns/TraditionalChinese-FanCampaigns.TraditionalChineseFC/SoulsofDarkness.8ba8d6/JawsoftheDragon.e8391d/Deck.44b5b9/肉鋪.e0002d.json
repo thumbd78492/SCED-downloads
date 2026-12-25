@@ -1,0 +1,22 @@
+{
+  "CardID": 3363000,
+  "CustomDeck": {
+    "33630": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15545150782799433088/050EFD25F82C04034C77F4EBA0B3ACC734AB15FA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"f2935f47-85b8-4581-a9f6-1099323b464b\"}",
+  "GUID": "e0002d",
+  "Name": "Card",
+  "Nickname": "肉鋪",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

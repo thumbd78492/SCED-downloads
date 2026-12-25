@@ -1,0 +1,23 @@
+{
+  "CardID": 3363103,
+  "CustomDeck": {
+    "33631": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11288429271302388388/D708D8556A1AC0E17F8ED5A3B7971BA40A3A4706/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17858445387501900523/6CB71360CC1A47C292FE888E60DC6BD861225157/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"1ecf9f07-f178-4309-88f4-94ad79f980ad\"}",
+  "GUID": "e00001",
+  "Name": "Card",
+  "Nickname": "進入聖堂",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

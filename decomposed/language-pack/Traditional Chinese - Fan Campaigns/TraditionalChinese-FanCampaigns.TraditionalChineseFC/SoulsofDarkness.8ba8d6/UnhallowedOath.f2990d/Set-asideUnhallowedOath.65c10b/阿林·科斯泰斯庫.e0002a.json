@@ -1,0 +1,23 @@
+{
+  "CardID": 3370404,
+  "CustomDeck": {
+    "33704": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15060291267789386934/6955C06DFDDFB5598E704D123964F929E587FC7A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16118763283541673947/DE578FDD7C922788F7669B5AEA0348699E1132CE/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"b404bae6-4179-4dcb-807d-61cbfc09e11f\"}",
+  "GUID": "e0002a",
+  "Name": "Card",
+  "Nickname": "阿林·科斯泰斯庫",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

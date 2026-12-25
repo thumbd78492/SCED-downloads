@@ -1,0 +1,22 @@
+{
+  "CardID": 3358900,
+  "CustomDeck": {
+    "33589": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9818005521360423616/FF7C30281D4FC26EE9153F46B889D802530ECAD7/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"3abf94c5-fcb5-4da4-afa2-6565dfba36a5\"}",
+  "GUID": "5cc551",
+  "Name": "Card",
+  "Nickname": "亞伯特·亨尼格",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

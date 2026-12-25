@@ -1,0 +1,22 @@
+{
+  "CardID": 3358200,
+  "CustomDeck": {
+    "33582": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10119527567407083412/0422477DE63AA0C212044FA9207DCE91592403BD/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"39318e25-dade-4895-9958-ea1e06e2b9b1\"}",
+  "GUID": "7f4245",
+  "Name": "Card",
+  "Nickname": "美德之路",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

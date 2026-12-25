@@ -1,0 +1,23 @@
+{
+  "CardID": 3363200,
+  "CustomDeck": {
+    "33632": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11900425483334926321/721229BDF27090A4BCED2091FA7EA3A664D814BA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17444931267015372092/642B7D41D2A4296F8AA6006F58741908D37C33E6/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"4bd88535-4deb-4406-a21f-f9c1efdeb954\"}",
+  "GUID": "e0004a",
+  "Name": "Card",
+  "Nickname": "僕人房",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

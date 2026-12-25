@@ -1,0 +1,23 @@
+{
+  "CardID": 3363202,
+  "CustomDeck": {
+    "33632": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11900425483334926321/721229BDF27090A4BCED2091FA7EA3A664D814BA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17444931267015372092/642B7D41D2A4296F8AA6006F58741908D37C33E6/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"68520b63-8710-4428-8e9e-ebc384064d35\"}",
+  "GUID": "e0004c",
+  "Name": "Card",
+  "Nickname": "酒窖",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

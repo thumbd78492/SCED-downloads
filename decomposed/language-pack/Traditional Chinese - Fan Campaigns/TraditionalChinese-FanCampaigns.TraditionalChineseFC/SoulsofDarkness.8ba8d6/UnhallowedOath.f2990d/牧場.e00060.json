@@ -1,0 +1,23 @@
+{
+  "CardID": 3370702,
+  "CustomDeck": {
+    "33707": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9830786324460483479/9B8D6B5B282E3399733201F9E5764EDEFC76A014/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11762253557297062539/CA75FDD45F8A9B8E3B8FB71F4ACA873F1472DA33/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"4c201d32-9976-421d-b9b5-e8cf409c6fdc\"}",
+  "GUID": "e00060",
+  "Name": "Card",
+  "Nickname": "牧場",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

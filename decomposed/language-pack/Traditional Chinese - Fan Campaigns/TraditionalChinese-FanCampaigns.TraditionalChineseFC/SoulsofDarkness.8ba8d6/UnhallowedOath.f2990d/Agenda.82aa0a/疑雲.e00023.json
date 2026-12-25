@@ -1,0 +1,23 @@
+{
+  "CardID": 3369804,
+  "CustomDeck": {
+    "33698": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15824639172928671008/9960CBE013FEC5FE47E6C5BEEC53ED1AE2151180/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13307685041938408301/EDC23331DE08188004CB0E1C0FFC19CC861B0C09/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"7c46e4f8-d9c0-4c00-ab56-908d645d87ef\"}",
+  "GUID": "e00023",
+  "Name": "Card",
+  "Nickname": "疑雲",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3364000,
+  "CustomDeck": {
+    "33640": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16513392058307011996/4662F3A41762098BED5E4A298059AAB6B74E5BC6/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16302364111137716681/95E5C11C3390E5BC3899E717B779F949CA04FC91/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"ec6cbd9a-b3d2-4689-823a-83acb34eca00\"}",
+  "GUID": "e00047",
+  "Name": "Card",
+  "Nickname": "地牢",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3370703,
+  "CustomDeck": {
+    "33707": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9830786324460483479/9B8D6B5B282E3399733201F9E5764EDEFC76A014/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11762253557297062539/CA75FDD45F8A9B8E3B8FB71F4ACA873F1472DA33/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"6a671bb8-8c86-4153-9ac5-efff989f7ddb\"}",
+  "GUID": "139dab",
+  "Name": "Card",
+  "Nickname": "社交推理指南",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3362000,
+  "CustomDeck": {
+    "33620": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17493165037165413165/52AD348BBC65BB2E03982C56391B5309F96C8E31/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14586201145469555789/E39786AB7B42F40FF3AE30047174CC46572655C1/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"d0e57b41-c214-4d4c-a624-35a616b1f55d\"}",
+  "GUID": "81c6ad",
+  "Name": "Card",
+  "Nickname": "哈洛德·坎德曼",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3362402,
+  "CustomDeck": {
+    "33624": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16012287237050540847/350B0C36B66A429C4286948861DD598F2375BFD2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13804727629003653423/3ACA0154DEC1A44A1A0166DD704E5E1D89CBEC34/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"fbd90459-48aa-495f-918c-9706d1c4c01a\"}",
+  "GUID": "c04f17",
+  "Name": "Card",
+  "Nickname": "拍賣大廳",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ContainedObjects_order": [
+    "血魔法.e00027",
+    "血魔法.e00025",
+    "血魔法.e00026",
+    "血魔法.e00018",
+    "血魔法.e00024",
+    "血魔法.e0001d",
+    "血魔法.e00021",
+    "血魔法.e0001f",
+    "血魔法.e0001e",
+    "血魔法.e00022"
+  ],
+  "ContainedObjects_path": "Deck.129d20",
+  "CustomDeck": {
+    "33614": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/H3iEZxa.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15743590611374410714/42E406E36E0159E2CC33F526E0EB7C880A906351/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    },
+    "33615": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/H3iEZxa.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14945526946252884248/9F57FB4750C76DDECD37814DD6DF52F33CD0BCE5/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3361504,
+    3361502,
+    3361503,
+    3361400,
+    3361501,
+    3361401,
+    3361404,
+    3361403,
+    3361402,
+    3361500
+  ],
+  "GUID": "129d20",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

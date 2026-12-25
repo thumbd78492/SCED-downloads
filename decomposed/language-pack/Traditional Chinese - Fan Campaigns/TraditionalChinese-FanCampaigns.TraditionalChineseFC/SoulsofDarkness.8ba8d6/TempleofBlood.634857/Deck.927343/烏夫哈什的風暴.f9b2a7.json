@@ -1,0 +1,22 @@
+{
+  "CardID": 3365800,
+  "CustomDeck": {
+    "33658": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18311641672513182590/C6B34D5E233ED99F719FEA5B2A8EA17E3DA90A6E/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"a3170df8-bc95-47f6-ae07-6443f3263463\"}",
+  "GUID": "f9b2a7",
+  "Name": "Card",
+  "Nickname": "烏夫哈什的風暴",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

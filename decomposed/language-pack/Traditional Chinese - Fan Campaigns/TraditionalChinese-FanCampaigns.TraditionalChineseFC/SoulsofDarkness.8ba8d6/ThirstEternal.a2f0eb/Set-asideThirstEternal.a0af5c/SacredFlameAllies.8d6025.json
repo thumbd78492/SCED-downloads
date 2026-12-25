@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "聖焰特使.e00014",
+    "奴僕狂信徒.e00013",
+    "聖焰聖騎士.e00001"
+  ],
+  "ContainedObjects_path": "SacredFlameAllies.8d6025",
+  "CustomDeck": {
+    "33672": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11944317263332442956/7AAE0BA4C9DE86566343CBBF48F174307F962DC9/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3367201,
+    3367200,
+    3367202
+  ],
+  "GUID": "8d6025",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Sacred Flame Allies",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "深坑陷阱.e00041",
+    "臨時肉鉤陷阱.e00040",
+    "臨時炸藥.e0003f",
+    "路障.e0003d",
+    "信仰之盾.e0003c",
+    "約翰·萊因哈特.e0003b",
+    "Deck.06771f",
+    "Deck.d83325",
+    "TheRedMist.eccb2c",
+    "昔日盟友.65312c",
+    "聖焰庇護所.e00034",
+    "鮮血聖約.e00029"
+  ],
+  "ContainedObjects_path": "Set-asideCrimsonHarvest.4f6c14",
+  "CustomMesh": {
+    "DiffuseURL": "http://i.imgur.com/yVhOLYs.jpg",
+    "MaterialIndex": 1,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/764975951334964971/3078F312706FC974833ECD2A359B87FD4F283509/",
+    "NormalURL": "http://i.imgur.com/f1ogHo6.jpg",
+    "TypeIndex": 6
+  },
+  "GUID": "4f6c14",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Set-aside (Crimson Harvest)",
+  "Transform": {
+    "scaleX": 2,
+    "scaleY": 2,
+    "scaleZ": 2
+  }
+}

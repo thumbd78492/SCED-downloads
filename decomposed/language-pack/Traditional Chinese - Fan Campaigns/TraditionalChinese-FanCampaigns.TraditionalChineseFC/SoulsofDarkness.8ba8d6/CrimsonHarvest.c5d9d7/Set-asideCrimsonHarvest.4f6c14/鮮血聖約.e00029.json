@@ -1,0 +1,23 @@
+{
+  "CardID": 3360500,
+  "CustomDeck": {
+    "33605": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/9ZGlqjg.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9436817237622208408/FFCEDCD7DA6F92038C1853E551979A9337D70047/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"2e109510-2e47-4777-9228-1205e52019b5\"}",
+  "GUID": "e00029",
+  "Name": "Card",
+  "Nickname": "鮮血聖約",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

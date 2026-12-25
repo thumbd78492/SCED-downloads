@@ -1,0 +1,23 @@
+{
+  "CardID": 3366504,
+  "CustomDeck": {
+    "33665": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12330137779211964910/1A11FB74637F59A29067DBB18127596EAC8EBBBC/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16052350975020394531/74AED64D4C0278B3EB7C407C47BC17CF175C81F6/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"0d807783-ce0e-460c-a4a1-57a5cf116c57\"}",
+  "GUID": "e0000b",
+  "Name": "Card",
+  "Nickname": "鮮血神廟",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

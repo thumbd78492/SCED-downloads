@@ -1,0 +1,22 @@
+{
+  "CardID": 3364601,
+  "CustomDeck": {
+    "33646": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9372580632406367568/B349225AB6170A073377CCF6E933C901526308BA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6520fa46-647f-427a-820a-7c93069f3065\"}",
+  "GUID": "e0000f",
+  "Name": "Card",
+  "Nickname": "不滿的保安",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

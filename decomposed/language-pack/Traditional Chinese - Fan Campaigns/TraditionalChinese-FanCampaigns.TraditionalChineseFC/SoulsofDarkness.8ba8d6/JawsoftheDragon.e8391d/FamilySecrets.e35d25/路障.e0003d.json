@@ -1,0 +1,23 @@
+{
+  "CardID": 3363404,
+  "CustomDeck": {
+    "33634": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/BmpntJG.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10989407700045825474/27EDCF7CFBCE61683929CDF2D8C49BAFD5AEA790/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"febadf0d-4497-4ad3-b6ac-39104240d862\"}",
+  "GUID": "e0003d",
+  "Name": "Card",
+  "Nickname": "路障",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

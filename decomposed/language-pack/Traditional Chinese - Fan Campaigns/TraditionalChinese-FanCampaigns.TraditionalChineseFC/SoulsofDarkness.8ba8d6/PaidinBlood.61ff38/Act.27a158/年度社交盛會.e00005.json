@@ -1,0 +1,23 @@
+{
+  "CardID": 3364201,
+  "CustomDeck": {
+    "33642": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10441234479553676570/6CC0B97C18BAA1FADA9F3A34D8ECE2037EE0FB6D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13744666068264853989/38086246E3F4402792CDC4E6AA816FF39D315C5D/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"91258cd6-c793-4c74-83fd-9d0cb66dd7b2\"}",
+  "GUID": "e00005",
+  "Name": "Card",
+  "Nickname": "年度社交盛會",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

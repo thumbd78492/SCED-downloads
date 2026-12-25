@@ -1,0 +1,23 @@
+{
+  "CardID": 3367800,
+  "CustomDeck": {
+    "33678": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/hsCHjNo.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16097692247754284372/BD84C1D2B533C45422585869995698DAA6DE3E73/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"70ff606f-55ea-46f1-a8da-f600c12040a2\"}",
+  "GUID": "e2a97f",
+  "Name": "Card",
+  "Nickname": "鮮血至尊",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

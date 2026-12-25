@@ -1,0 +1,23 @@
+{
+  "CardID": 3358803,
+  "CustomDeck": {
+    "33588": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10792607518600320906/C6F016E4AEEE004CEBF6A93E7FE62102AAC89B0B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12323532299304910526/18BB36AC818F18C3145880F2715C67721DCA089A/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"3b99d11e-6f98-4cb1-b51e-bd999d0133f9\"}",
+  "GUID": "a4046d",
+  "Name": "Card",
+  "Nickname": "星界空間",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

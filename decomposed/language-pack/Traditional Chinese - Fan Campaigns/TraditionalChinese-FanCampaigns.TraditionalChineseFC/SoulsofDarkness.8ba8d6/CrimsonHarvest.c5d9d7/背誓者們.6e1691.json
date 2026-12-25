@@ -1,0 +1,23 @@
+{
+  "CardID": 3360800,
+  "CustomDeck": {
+    "33608": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17972478995383125125/E6569D2DA9C05673689DC12FC67EB741345196CC/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10231266627625400349/40BE3FD8C0288CB875A753A9E12AD7169E2F2FD8/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"2bc724a3-4090-47c7-95d5-43cfb46a534e\"}",
+  "GUID": "6e1691",
+  "Name": "Card",
+  "Nickname": "背誓者們",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3370502,
+  "CustomDeck": {
+    "33705": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15516610432139050580/6A38894CD7EA12C1BC0BE9CD55F0644A158C3D60/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"1e019c9a-b134-4384-bd16-2da7a2771c82\"}",
+  "GUID": "e00073",
+  "Name": "Card",
+  "Nickname": "口譯員",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

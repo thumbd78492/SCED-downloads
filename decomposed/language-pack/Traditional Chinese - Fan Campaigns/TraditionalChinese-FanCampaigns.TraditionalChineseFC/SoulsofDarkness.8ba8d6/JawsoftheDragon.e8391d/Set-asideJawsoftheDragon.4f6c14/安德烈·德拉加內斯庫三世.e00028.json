@@ -1,0 +1,22 @@
+{
+  "CardID": 3363701,
+  "CustomDeck": {
+    "33637": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11231618801835019649/D702A064DE1F611160B6CB901A3CAC62D8B10B2F/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"fdca4783-6dca-4586-b947-8abeb5ccaf7d\"}",
+  "GUID": "e00028",
+  "Name": "Card",
+  "Nickname": "安德烈·德拉加內斯庫三世",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

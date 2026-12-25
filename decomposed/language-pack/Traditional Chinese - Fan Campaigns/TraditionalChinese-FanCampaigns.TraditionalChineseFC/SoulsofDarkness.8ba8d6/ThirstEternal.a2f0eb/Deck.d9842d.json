@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "烏夫哈什逼近.e00002",
+    "幽暗之魂.e00001",
+    "烏夫哈什降臨.e00006"
+  ],
+  "ContainedObjects_path": "Deck.d9842d",
+  "CustomDeck": {
+    "33667": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15218729622598710237/8B9DA099EBB943B39A4A382FB9F4ECA99E6D4F5F/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16956128706385781629/B99BB3CA17F01AE8A7A186B2D80DE430BFB6C87C/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3366701,
+    3366700,
+    3366702
+  ],
+  "GUID": "d9842d",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

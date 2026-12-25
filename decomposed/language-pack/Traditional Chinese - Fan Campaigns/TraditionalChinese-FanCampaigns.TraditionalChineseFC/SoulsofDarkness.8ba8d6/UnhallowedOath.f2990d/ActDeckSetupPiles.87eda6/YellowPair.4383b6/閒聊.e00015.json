@@ -1,0 +1,23 @@
+{
+  "CardID": 3369101,
+  "CustomDeck": {
+    "33691": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14565324308587782418/DF224F4F07AD5F2CDFDDF7E351C26D9C43DBDA65/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15951425247879453679/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"fbb6ea9e-6813-4051-b6ee-3d053550defa\"}",
+  "GUID": "e00015",
+  "Name": "Card",
+  "Nickname": "閒聊",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

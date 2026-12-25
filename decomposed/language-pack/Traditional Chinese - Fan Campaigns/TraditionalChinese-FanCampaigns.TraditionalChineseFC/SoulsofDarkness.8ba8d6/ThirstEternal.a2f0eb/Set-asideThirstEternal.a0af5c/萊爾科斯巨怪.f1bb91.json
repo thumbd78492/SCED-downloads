@@ -1,0 +1,22 @@
+{
+  "CardID": 3367601,
+  "CustomDeck": {
+    "33676": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16249085727474383776/B665D7E6D531B57E972333A3F0B88C7826A08211/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"307dab51-d5a6-42f4-ba28-d49b6fa7909a\"}",
+  "GUID": "f1bb91",
+  "Name": "Card",
+  "Nickname": "萊爾科斯巨怪",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

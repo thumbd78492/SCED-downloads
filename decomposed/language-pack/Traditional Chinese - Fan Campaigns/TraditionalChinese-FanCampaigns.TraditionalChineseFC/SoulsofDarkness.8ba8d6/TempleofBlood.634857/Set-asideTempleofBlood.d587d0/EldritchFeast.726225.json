@@ -1,0 +1,36 @@
+{
+  "ContainedObjects_order": [
+    "恐血症.2cb4dc",
+    "血色什一稅.e00004",
+    "血色迷茫.9c7610",
+    "血色什一稅.5b7cbd",
+    "血管迷走性昏厥.3709e8"
+  ],
+  "ContainedObjects_path": "EldritchFeast.726225",
+  "CustomDeck": {
+    "33659": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15595311993224100304/42B4E97FF451E729DA3B366543B633C206910CF0/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3365900,
+    3365902,
+    3365903,
+    3365902,
+    3365901
+  ],
+  "GUID": "726225",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Eldritch Feast",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

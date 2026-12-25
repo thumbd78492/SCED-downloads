@@ -1,0 +1,22 @@
+{
+  "CardID": 3367402,
+  "CustomDeck": {
+    "33674": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12886894477809386646/291B9853942362C1EBF4583CBB22A3544B97430D/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"4c3fb68e-2828-453f-b7e7-b5e7b3317188\"}",
+  "GUID": "e037b6",
+  "Name": "Card",
+  "Nickname": "火焰之路",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

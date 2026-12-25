@@ -1,0 +1,23 @@
+{
+  "CardID": 3369201,
+  "CustomDeck": {
+    "33692": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16547281880929130783/AD91E21A488B0F19D917B1736FC025BF6E39B6F5/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12073113071144569029/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"0df0bb01-cc51-46b0-895c-19f974a8519c\"}",
+  "GUID": "e00016",
+  "Name": "Card",
+  "Nickname": "戒備",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

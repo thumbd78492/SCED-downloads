@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "鮮血之力.92d112",
+    "鮮血神廟.e00001",
+    "攀登.f8e3c3"
+  ],
+  "ContainedObjects_path": "Deck.1a173d",
+  "CustomDeck": {
+    "33655": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14034113434438065882/0455185FF182531590E33720C9AB90EB3DB55F01/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12137290144050576963/E250BEDA3E07C4A5F08AD64C730E3981640BCE0F/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3365501,
+    3365502,
+    3365500
+  ],
+  "GUID": "1a173d",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

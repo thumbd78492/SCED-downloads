@@ -1,0 +1,23 @@
+{
+  "CardID": 3365303,
+  "CustomDeck": {
+    "33653": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15042084972489940172/B0E7C1684C8FCD2224C26ACB0AE117EDE46F5440/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13872777400396055781/195319B6DBB3B4E850BB1990899FBA535CB7F82F/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"0842f807-4be5-4dc8-b97d-2d2639b7b231\"}",
+  "GUID": "e0002b",
+  "Name": "Card",
+  "Nickname": "莉迪亞·米哈伊洛夫",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

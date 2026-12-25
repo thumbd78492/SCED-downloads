@@ -1,0 +1,22 @@
+{
+  "CardID": 3357903,
+  "CustomDeck": {
+    "33579": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12466824134246773818/2EBB05D8DC25240981560A8B015AD9BED51366E2/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6e0fe63f-69c8-4131-b98a-ac7b7fbdaa74\"}",
+  "GUID": "5b7cbd",
+  "Name": "Card",
+  "Nickname": "血色什一稅",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

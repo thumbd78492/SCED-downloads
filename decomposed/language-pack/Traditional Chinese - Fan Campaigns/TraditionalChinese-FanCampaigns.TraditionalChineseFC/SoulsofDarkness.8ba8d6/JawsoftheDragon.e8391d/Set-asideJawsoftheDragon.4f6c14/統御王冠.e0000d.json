@@ -1,0 +1,22 @@
+{
+  "CardID": 3363803,
+  "CustomDeck": {
+    "33638": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12444336567727557898/A728773E922BECF40409CCD357E36EB7D150D479/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"f181c461-7e64-490f-9ee6-bbd088fb3de9\"}",
+  "GUID": "e0000d",
+  "Name": "Card",
+  "Nickname": "統御王冠",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

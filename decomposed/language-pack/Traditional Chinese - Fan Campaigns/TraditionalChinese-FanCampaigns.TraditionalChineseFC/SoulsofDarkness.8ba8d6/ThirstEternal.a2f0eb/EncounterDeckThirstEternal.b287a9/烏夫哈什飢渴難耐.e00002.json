@@ -1,0 +1,22 @@
+{
+  "CardID": 3366905,
+  "CustomDeck": {
+    "33669": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11257528544602890451/16A23133FBA7200C26BC211797777F3A6CA67FA2/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"4cac7c62-6a55-4f2d-9f3f-d762cf658713\"}",
+  "GUID": "e00002",
+  "Name": "Card",
+  "Nickname": "烏夫哈什飢渴難耐",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

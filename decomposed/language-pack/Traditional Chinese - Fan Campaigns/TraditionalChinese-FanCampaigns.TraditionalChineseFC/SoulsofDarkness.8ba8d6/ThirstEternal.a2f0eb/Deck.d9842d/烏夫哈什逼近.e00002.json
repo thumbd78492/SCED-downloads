@@ -1,0 +1,23 @@
+{
+  "CardID": 3366701,
+  "CustomDeck": {
+    "33667": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15218729622598710237/8B9DA099EBB943B39A4A382FB9F4ECA99E6D4F5F/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16956128706385781629/B99BB3CA17F01AE8A7A186B2D80DE430BFB6C87C/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"dce98620-308e-456b-82d3-199c2259c693\"}",
+  "GUID": "e00002",
+  "Name": "Card",
+  "Nickname": "烏夫哈什逼近",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

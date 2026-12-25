@@ -1,0 +1,23 @@
+{
+  "CardID": 3370605,
+  "CustomDeck": {
+    "33706": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13117110873312439659/AE3C53F81B864CE66154C05231CE2D82D1D4BEE5/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9853068269778422524/AD311D481F3B6762AAD34BACFFA459EF0D5D6BE9/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"2513d484-d4c1-4b68-9dbf-838a7fef41ec\"}",
+  "GUID": "e00062",
+  "Name": "Card",
+  "Nickname": "德拉加努利谷",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

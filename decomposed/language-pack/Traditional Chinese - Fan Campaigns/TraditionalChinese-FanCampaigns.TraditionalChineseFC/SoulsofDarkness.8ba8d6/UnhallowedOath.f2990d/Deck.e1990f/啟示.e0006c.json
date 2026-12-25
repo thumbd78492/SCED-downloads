@@ -1,0 +1,23 @@
+{
+  "CardID": 3370107,
+  "CustomDeck": {
+    "33701": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13608633295818222507/A29E5A9F07B004EE3634524FF82BFDF8366A426D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15928002868449405487/9B72B4925A10E080DF3556933B6250DC95916CB4/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"8508efeb-3615-412d-a6f1-9789f62c6718\"}",
+  "GUID": "e0006c",
+  "Name": "Card",
+  "Nickname": "啟示",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3368001,
+  "CustomDeck": {
+    "33680": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16943888277419995835/1F9016F4295F03A5DA650F542A16B0D660F09CD5/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13745429441254596713/C29DF6B831A6690A92D80006CC3ED1045AFE5A69/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"cf8ed377-bd0f-43b7-8844-796ae7c34998\"}",
+  "GUID": "7b78b9",
+  "Name": "Card",
+  "Nickname": "永恆之渴",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3365301,
+  "CustomDeck": {
+    "33653": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15042084972489940172/B0E7C1684C8FCD2224C26ACB0AE117EDE46F5440/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13872777400396055781/195319B6DBB3B4E850BB1990899FBA535CB7F82F/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"cbc9f23a-f729-42d9-936c-a978dc89e534\"}",
+  "GUID": "59e4bd",
+  "Name": "Card",
+  "Nickname": "接待處",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

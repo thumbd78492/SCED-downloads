@@ -1,0 +1,34 @@
+{
+  "ContainedObjects_order": [
+    "逃出城堡！.e00004",
+    "進入聖堂.e00001",
+    "家族團聚.e00002",
+    "家族秘密.da18d0"
+  ],
+  "ContainedObjects_path": "Deck.6f9f26",
+  "CustomDeck": {
+    "33631": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11288429271302388388/D708D8556A1AC0E17F8ED5A3B7971BA40A3A4706/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17858445387501900523/6CB71360CC1A47C292FE888E60DC6BD861225157/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3363102,
+    3363103,
+    3363100,
+    3363101
+  ],
+  "GUID": "6f9f26",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

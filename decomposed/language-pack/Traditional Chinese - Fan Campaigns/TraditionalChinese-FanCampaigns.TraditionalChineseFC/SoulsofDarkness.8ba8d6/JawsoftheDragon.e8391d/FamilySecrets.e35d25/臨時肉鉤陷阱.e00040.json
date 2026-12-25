@@ -1,0 +1,23 @@
+{
+  "CardID": 3363403,
+  "CustomDeck": {
+    "33634": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/BmpntJG.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10989407700045825474/27EDCF7CFBCE61683929CDF2D8C49BAFD5AEA790/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"199a144e-e589-41fc-9f4b-b8850c7f3372\"}",
+  "GUID": "e00040",
+  "Name": "Card",
+  "Nickname": "臨時肉鉤陷阱",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

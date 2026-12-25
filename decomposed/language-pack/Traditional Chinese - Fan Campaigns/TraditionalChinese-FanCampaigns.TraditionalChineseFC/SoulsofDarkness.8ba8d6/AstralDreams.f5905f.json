@@ -1,0 +1,56 @@
+{
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/959719855119695911/931B9829687A20F4DEADB36DA57B7E6D76792231/",
+        "Name": "dunwich_back",
+        "Size": 7.4
+      },
+      "Transform": {
+        "posX": -0.002,
+        "posY": -0.09,
+        "posZ": -0.003,
+        "rotX": 270,
+        "scaleX": 2.00000215,
+        "scaleY": 2.00000238,
+        "scaleZ": 2.00000262
+      }
+    }
+  ],
+  "ContainedObjects_order": [
+    "不請自來的夢.f9ec84",
+    "Agenda.002aca",
+    "Set-asideAstralDreams.65c10b",
+    "聯結點.cbe2ac",
+    "星界之夢.e00003",
+    "EncounterDeck.e0003a",
+    "地下酒吧.e00059"
+  ],
+  "ContainedObjects_path": "AstralDreams.f5905f",
+  "CustomMesh": {
+    "Convex": false,
+    "CustomShader": {
+      "FresnelStrength": 0.0,
+      "SpecularColor": {
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "SpecularIntensity": 0.0,
+      "SpecularSharpness": 2.0
+    },
+    "DiffuseURL": "https://i.ibb.co/YydvWny/scenario-3.png",
+    "MaterialIndex": 3,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/62583916778515333/9F0BE0C211BE3BD1725B4B855F5D3C9C0D020394/",
+    "TypeIndex": 6
+  },
+  "GUID": "f5905f",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Astral Dreams",
+  "Transform": {
+    "scaleX": 2.21,
+    "scaleY": 0.46,
+    "scaleZ": 2.42
+  }
+}

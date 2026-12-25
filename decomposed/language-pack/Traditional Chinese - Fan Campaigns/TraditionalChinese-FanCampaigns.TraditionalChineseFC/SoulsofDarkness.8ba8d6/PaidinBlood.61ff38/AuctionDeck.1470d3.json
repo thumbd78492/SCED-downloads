@@ -1,0 +1,56 @@
+{
+  "ContainedObjects_order": [
+    "美德之路.e00010",
+    "統御王冠.e0000d",
+    "鍍金顱骨.e0000b",
+    "猩紅面紗.e0000a",
+    "聖杯王牌.e00006",
+    "力量之路.e0000c",
+    "神秘羅盤.e0000f",
+    "祝福圖騰.e00009",
+    "聖焰護甲.3e8c25",
+    "幸運硬幣.e0000e",
+    "聯結點衰弱.e00007"
+  ],
+  "ContainedObjects_path": "AuctionDeck.1470d3",
+  "CustomDeck": {
+    "33644": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13896975081619348419/EDC37BBBBA12DD211FF9AFE10F26F3D5B8E084A8/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    },
+    "33645": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12737062548599475671/C1AD8E379D26D9843A8C26C8FADBB0A0B71677ED/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3364500,
+    3364405,
+    3364504,
+    3364402,
+    3364501,
+    3364400,
+    3364404,
+    3364403,
+    3364502,
+    3364401,
+    3364503
+  ],
+  "GUID": "1470d3",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Auction Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3364302,
+  "CustomDeck": {
+    "33643": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11130672497268884797/21FDA756B1D22FC6B67BDECF7FD102B2EA77F630/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10716658054007858350/C1D3E0580E1C5FD84C1A97D0BD8860DE93622F38/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"80e7a17c-61ee-4679-b263-e8a12b41f4d3\"}",
+  "GUID": "e00003",
+  "Name": "Card",
+  "Nickname": "第二次喊價！",
+  "Transform": {
+    "scaleX": 0.7146703,
+    "scaleY": 1,
+    "scaleZ": 0.7146703
+  }
+}

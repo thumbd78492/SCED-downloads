@@ -1,0 +1,23 @@
+{
+  "CardID": 3362602,
+  "CustomDeck": {
+    "33626": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11330276419467414781/C5642C591CC5A79DE10D8415F2D11C9AF9EA5780/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11415865023033845041/2E2B890914F01C3E2B4B07EE643D078AF405AB16/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"71f95776-dd95-4a03-883a-91124a9665ed\"}",
+  "GUID": "e0004b",
+  "Name": "Card",
+  "Nickname": "王座大廳",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

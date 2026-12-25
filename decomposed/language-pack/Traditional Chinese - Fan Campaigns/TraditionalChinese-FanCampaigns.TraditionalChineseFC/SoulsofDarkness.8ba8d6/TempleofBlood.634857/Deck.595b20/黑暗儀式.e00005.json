@@ -1,0 +1,23 @@
+{
+  "CardID": 3365601,
+  "CustomDeck": {
+    "33656": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12820982102431771901/8EB2EDBBF4768459216A8F06FC1B51AE2777E326/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9379634754053847784/8863A1540A557EF1D246FFE7F0267784D5F1D952/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"756e7fab-47b3-4542-948c-a835224aa815\"}",
+  "GUID": "e00005",
+  "Name": "Card",
+  "Nickname": "黑暗儀式",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

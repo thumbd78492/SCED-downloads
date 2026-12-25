@@ -1,0 +1,22 @@
+{
+  "CardID": 3365802,
+  "CustomDeck": {
+    "33658": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18311641672513182590/C6B34D5E233ED99F719FEA5B2A8EA17E3DA90A6E/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"b853d7fb-4a3b-470d-9ad0-94555bd8d5ed\"}",
+  "GUID": "407ec6",
+  "Name": "Card",
+  "Nickname": "誘惑",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

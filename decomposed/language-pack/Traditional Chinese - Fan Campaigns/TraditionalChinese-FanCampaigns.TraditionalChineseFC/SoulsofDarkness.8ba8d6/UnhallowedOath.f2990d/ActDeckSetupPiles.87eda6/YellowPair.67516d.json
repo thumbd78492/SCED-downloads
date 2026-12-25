@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "伊凡·博泰扎圖.e0001e",
+    "口風甚緊.e00018"
+  ],
+  "ContainedObjects_path": "YellowPair.67516d",
+  "CustomDeck": {
+    "33694": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12184016218660586457/667A76E8CA175099C08B8652ADC739C700F99A5D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12195212223393809111/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3369400,
+    3369401
+  ],
+  "GUID": "67516d",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Yellow Pair",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

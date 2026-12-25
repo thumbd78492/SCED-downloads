@@ -1,0 +1,22 @@
+{
+  "CardID": 3362500,
+  "CustomDeck": {
+    "33625": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13788625818057678415/B89B14E767BDF42FAB0A9C0CD199289558D740BC/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"a2b6edac-605e-4dc9-9f3a-bb9559120bd3\"}",
+  "GUID": "e00012",
+  "Name": "Card",
+  "Nickname": "庫特警探",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

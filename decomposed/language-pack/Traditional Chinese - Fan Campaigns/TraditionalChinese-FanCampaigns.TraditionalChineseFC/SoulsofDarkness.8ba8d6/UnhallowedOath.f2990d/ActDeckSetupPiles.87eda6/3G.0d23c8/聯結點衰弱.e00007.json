@@ -1,0 +1,23 @@
+{
+  "CardID": 3368301,
+  "CustomDeck": {
+    "33683": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9834209402156226959/0A6CC9AF8DBFF3A935C78782A069B751F43D05FD/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14002844377193014170/3916D109A8DFB944AA1F55A73E89546BE44A3DBB/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"bb68818b-dfa0-43a7-9cc4-4a9fcd64c45d\"}",
+  "GUID": "e00007",
+  "Name": "Card",
+  "Nickname": "聯結點衰弱",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

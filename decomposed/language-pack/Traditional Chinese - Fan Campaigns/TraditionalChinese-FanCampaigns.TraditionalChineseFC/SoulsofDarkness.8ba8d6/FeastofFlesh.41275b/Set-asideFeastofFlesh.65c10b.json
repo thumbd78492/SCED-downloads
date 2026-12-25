@@ -1,0 +1,35 @@
+{
+  "ContainedObjects_order": [
+    "鮮血之力.e00001",
+    "梅·歐布萊恩.e00015",
+    "鮮血聖杯.e00011",
+    "BloodMagus.e00024",
+    "法蘭西山宅邸.e0005b",
+    "梅的相機.e00016",
+    "馬伍德夫人.e00002",
+    "哈洛德·坎德曼.81c6ad",
+    "Deck.4711b7",
+    "摩托車.386604",
+    "Deck.a06f7d",
+    "布倫特利員工鑰匙.20d35e",
+    "BloodMagic.e0002b",
+    "Act2Locations.d14543"
+  ],
+  "ContainedObjects_path": "Set-asideFeastofFlesh.65c10b",
+  "CustomMesh": {
+    "DiffuseURL": "http://i.imgur.com/yVhOLYs.jpg",
+    "MaterialIndex": 1,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/764975951334964971/3078F312706FC974833ECD2A359B87FD4F283509/",
+    "NormalURL": "http://i.imgur.com/f1ogHo6.jpg",
+    "TypeIndex": 6
+  },
+  "GUID": "65c10b",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Set-aside (Feast of Flesh)",
+  "Transform": {
+    "scaleX": 2,
+    "scaleY": 2,
+    "scaleZ": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3362805,
+  "CustomDeck": {
+    "33628": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16520480888647943902/0527B7FEDC94089AFB4DA7D10EE201B97E720CB7/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"432b41c9-8535-4d92-88bc-639c06e50086\"}",
+  "GUID": "e00004",
+  "Name": "Card",
+  "Nickname": "大吃一驚！",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

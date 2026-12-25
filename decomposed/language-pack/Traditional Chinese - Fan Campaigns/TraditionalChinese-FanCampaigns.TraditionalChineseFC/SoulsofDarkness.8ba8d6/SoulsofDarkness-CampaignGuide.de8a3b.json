@@ -1,0 +1,18 @@
+{
+  "CustomPDF": {
+    "PDFPage": 0,
+    "PDFPageOffset": 0,
+    "PDFPassword": "",
+    "PDFUrl": "https://steamusercontent-a.akamaihd.net/ugc/16427436544203680135/20CD135D19372E861763FAF70614AAB4501A964A/"
+  },
+  "GMNotes": "{\"id\":\"CG-SoulsOfDarkness\"}",
+  "GUID": "de8a3b",
+  "Hands": false,
+  "Name": "Custom_PDF",
+  "Nickname": "Souls of Darkness - Campaign Guide",
+  "Transform": {
+    "scaleX": 3,
+    "scaleY": 1,
+    "scaleZ": 3
+  }
+}

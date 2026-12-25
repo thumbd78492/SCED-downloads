@@ -1,0 +1,22 @@
+{
+  "CardID": 3370203,
+  "CustomDeck": {
+    "33702": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15804910100763053601/7243E5F1C775A42B289E74613212C5081AEBF4B7/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"0f138e8f-c65e-49f4-954f-3da56a354409\"}",
+  "GUID": "e00050",
+  "Name": "Card",
+  "Nickname": "清醒惡夢",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

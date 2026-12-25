@@ -1,0 +1,23 @@
+{
+  "CardID": 3359400,
+  "CustomDeck": {
+    "33594": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13523853443289747895/F4396EDB8418AAA5AC07052DBF11D0EB348D0ADE/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15427725123681119974/F5F3A0CF435E9F2719706EF9B2099665464B70B7/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"d10aa77a-1191-4fe0-8c64-36b94b612e67\"}",
+  "GUID": "f9ec84",
+  "Name": "Card",
+  "Nickname": "不請自來的夢",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

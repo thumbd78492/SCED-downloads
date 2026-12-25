@@ -1,0 +1,23 @@
+{
+  "CardID": 3366100,
+  "CustomDeck": {
+    "33661": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13225617993990280806/02CF91C6D9031AD0A821A03C4A70098923EAA59B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13003037912461401512/71443408282FA2130EF54D53B110E78F104A4EE2/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"d5d173ba-bdb6-4ea1-b3de-6ea505135f57\"}",
+  "GUID": "2aedc5",
+  "Name": "Card",
+  "Nickname": "烏夫哈什祭壇",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

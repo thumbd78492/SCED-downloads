@@ -1,0 +1,23 @@
+{
+  "ContainedObjects_order": [
+    "阿卡姆報社.e00057",
+    "商業區.e00058",
+    "艾肖希爾酒店.e00059",
+    "商人區.e0005c",
+    "米斯卡塔尼克大學.e0005d",
+    "北城區.e0005e",
+    "孤兒院.e0005f",
+    "警察局.e00060",
+    "河岸城.e00061"
+  ],
+  "ContainedObjects_path": "Act2Locations.d14543",
+  "GUID": "d14543",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Act 2 Locations",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

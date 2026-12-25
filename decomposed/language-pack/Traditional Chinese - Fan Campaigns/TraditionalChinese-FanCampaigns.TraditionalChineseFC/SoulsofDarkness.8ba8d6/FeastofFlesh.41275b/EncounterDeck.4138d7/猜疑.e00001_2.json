@@ -1,0 +1,22 @@
+{
+  "CardID": 3361200,
+  "CustomDeck": {
+    "33612": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13528709975150155865/9E27A582EA3F5619B9F35DB5FB491F8247DBDE91/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"af258993-d887-44c6-ad7b-8446f973ee97\"}",
+  "GUID": "e00001",
+  "Name": "Card",
+  "Nickname": "猜疑",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

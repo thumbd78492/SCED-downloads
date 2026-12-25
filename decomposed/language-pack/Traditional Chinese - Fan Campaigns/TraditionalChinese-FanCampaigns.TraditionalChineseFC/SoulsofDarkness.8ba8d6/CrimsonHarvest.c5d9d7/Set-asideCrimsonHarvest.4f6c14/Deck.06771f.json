@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "烏夫哈什癆症.e0003a",
+    "烏夫哈什癆症.e00039",
+    "烏夫哈什癆症.e00038",
+    "烏夫哈什癆症.e00037"
+  ],
+  "ContainedObjects_path": "Deck.06771f",
+  "CustomDeck": {
+    "33599": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9936267889636875122/54A1A2CAF86B04D4721DA2F56661E9340E910310/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3359900,
+    3359900,
+    3359900,
+    3359900
+  ],
+  "GUID": "06771f",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

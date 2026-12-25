@@ -1,0 +1,23 @@
+{
+  "CardID": 3363101,
+  "CustomDeck": {
+    "33631": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11288429271302388388/D708D8556A1AC0E17F8ED5A3B7971BA40A3A4706/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17858445387501900523/6CB71360CC1A47C292FE888E60DC6BD861225157/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"ceea9e95-ff6b-46e8-bff5-ad651558ac72\"}",
+  "GUID": "da18d0",
+  "Name": "Card",
+  "Nickname": "家族秘密",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

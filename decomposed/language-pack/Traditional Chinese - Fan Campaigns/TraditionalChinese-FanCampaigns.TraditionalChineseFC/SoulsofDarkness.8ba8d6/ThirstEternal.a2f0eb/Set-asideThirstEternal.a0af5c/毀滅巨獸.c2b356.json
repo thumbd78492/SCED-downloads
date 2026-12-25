@@ -1,0 +1,22 @@
+{
+  "CardID": 3367600,
+  "CustomDeck": {
+    "33676": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16249085727474383776/B665D7E6D531B57E972333A3F0B88C7826A08211/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"e62fdb08-dffc-4ba8-8160-143820e71c88\"}",
+  "GUID": "c2b356",
+  "Name": "Card",
+  "Nickname": "毀滅巨獸",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3364600,
+  "CustomDeck": {
+    "33646": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9372580632406367568/B349225AB6170A073377CCF6E933C901526308BA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6d546fb4-57c8-458a-8a81-185bd1aa959e\"}",
+  "GUID": "e00022",
+  "Name": "Card",
+  "Nickname": "上鎖的門",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

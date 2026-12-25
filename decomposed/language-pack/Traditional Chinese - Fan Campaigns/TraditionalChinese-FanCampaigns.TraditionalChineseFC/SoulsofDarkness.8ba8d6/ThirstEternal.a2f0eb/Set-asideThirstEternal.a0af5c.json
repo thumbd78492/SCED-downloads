@@ -1,0 +1,40 @@
+{
+  "ContainedObjects_order": [
+    "鮮血之力.e00001",
+    "嶄新的開始.cb3176",
+    "存在恐懼.a0443e",
+    "烏夫哈什編年史.1a85cf",
+    "入夢者.e00005",
+    "吉·霍維格.e00004",
+    "烏夫哈什.e00007",
+    "伊斯石板.db53dc",
+    "伸縮操縱器.3d00ab",
+    "火焰之路.e037b6",
+    "克圖格亞結界.2e4285",
+    "阿卡姆居民.6993bf",
+    "萊爾科斯巨怪.f1bb91",
+    "毀滅巨獸.c2b356",
+    "Hemophages.cca448",
+    "入夢者聖約.e00001",
+    "SacredFlameAllies.8d6025",
+    "AstralLocations.77d434",
+    "鮮血至尊.e2a97f"
+  ],
+  "ContainedObjects_path": "Set-asideThirstEternal.a0af5c",
+  "CustomMesh": {
+    "DiffuseURL": "http://i.imgur.com/yVhOLYs.jpg",
+    "MaterialIndex": 1,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/764975951334964971/3078F312706FC974833ECD2A359B87FD4F283509/",
+    "NormalURL": "http://i.imgur.com/f1ogHo6.jpg",
+    "TypeIndex": 6
+  },
+  "GUID": "a0af5c",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Set-aside (Thirst Eternal)",
+  "Transform": {
+    "scaleX": 2,
+    "scaleY": 2,
+    "scaleZ": 2
+  }
+}

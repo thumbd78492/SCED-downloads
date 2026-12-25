@@ -1,0 +1,23 @@
+{
+  "CardID": 3369100,
+  "CustomDeck": {
+    "33691": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14565324308587782418/DF224F4F07AD5F2CDFDDF7E351C26D9C43DBDA65/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15951425247879453679/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"8d69e0b7-5b2d-4421-b010-df8e2515f151\"}",
+  "GUID": "e0001b",
+  "Name": "Card",
+  "Nickname": "交談",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

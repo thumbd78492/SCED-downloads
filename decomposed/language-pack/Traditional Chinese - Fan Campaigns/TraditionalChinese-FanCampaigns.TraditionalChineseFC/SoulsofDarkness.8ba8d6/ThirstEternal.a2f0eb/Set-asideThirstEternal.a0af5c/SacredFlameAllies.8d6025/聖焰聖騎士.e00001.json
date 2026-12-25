@@ -1,0 +1,22 @@
+{
+  "CardID": 3367202,
+  "CustomDeck": {
+    "33672": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11944317263332442956/7AAE0BA4C9DE86566343CBBF48F174307F962DC9/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"9bf60d48-fe60-4391-9b77-40feb3980d55\"}",
+  "GUID": "e00001",
+  "Name": "Card",
+  "Nickname": "聖焰聖騎士",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3363005,
+  "CustomDeck": {
+    "33630": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15545150782799433088/050EFD25F82C04034C77F4EBA0B3ACC734AB15FA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6e767f5a-c1d3-4f73-9a6d-7733c346c437\"}",
+  "GUID": "e00024",
+  "Name": "Card",
+  "Nickname": "駭人暴行",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

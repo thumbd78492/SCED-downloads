@@ -1,0 +1,22 @@
+{
+  "CardID": 3369903,
+  "CustomDeck": {
+    "33699": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18222867802626237256/8989800259A4CF0DC3912903E9D5974604022C06/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"7f76acb7-369f-487f-8a6e-5c2b6d34a349\"}",
+  "GUID": "e00040",
+  "Name": "Card",
+  "Nickname": "惶恐不安",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

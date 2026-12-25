@@ -1,0 +1,22 @@
+{
+  "CardID": 3370000,
+  "CustomDeck": {
+    "33700": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17997789598764335802/ECEC496A31AC5B13255BA7A4D96363AFCCC52FDB/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"c2c0858d-4f54-4bd0-ac6e-8932dc16535a\"}",
+  "GUID": "e0003e",
+  "Name": "Card",
+  "Nickname": "血梟",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

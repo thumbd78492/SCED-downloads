@@ -1,0 +1,70 @@
+{
+  "ContainedObjects_order": [
+    "力量使人腐化.2c92f6",
+    "睡眠不足.e0003b",
+    "譫妄.e00032",
+    "歇斯底里.e00036",
+    "失禮.e00034",
+    "失禮.e00033",
+    "詞不達意.e00008",
+    "血梟之歌.e0003c",
+    "血梟之歌.e0003d",
+    "血梟.e0003e",
+    "詞不達意.e00007",
+    "血梟.e0003f",
+    "守誓者.e00009",
+    "惶恐不安.e00040",
+    "歇斯底里.e00035",
+    "惶恐不安.e00041",
+    "譫妄.e00031",
+    "睡眠不足.e0003a"
+  ],
+  "ContainedObjects_path": "Day.e00042",
+  "CustomDeck": {
+    "33699": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18222867802626237256/8989800259A4CF0DC3912903E9D5974604022C06/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    },
+    "33700": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17997789598764335802/ECEC496A31AC5B13255BA7A4D96363AFCCC52FDB/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3369900,
+    3369905,
+    3370004,
+    3369904,
+    3369901,
+    3369901,
+    3370003,
+    3370002,
+    3370002,
+    3370000,
+    3370003,
+    3370001,
+    3369902,
+    3369903,
+    3369904,
+    3369903,
+    3370004,
+    3369905
+  ],
+  "GUID": "e00042",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Day",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

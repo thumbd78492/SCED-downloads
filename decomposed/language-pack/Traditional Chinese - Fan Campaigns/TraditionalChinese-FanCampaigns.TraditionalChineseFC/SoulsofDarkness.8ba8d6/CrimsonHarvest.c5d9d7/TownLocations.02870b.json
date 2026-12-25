@@ -1,0 +1,22 @@
+{
+  "ContainedObjects_order": [
+    "城鎮廣場.e00035",
+    "法院.e0002f",
+    "市場.e00031",
+    "旅店.f0056c",
+    "墓園.e0002e",
+    "肉鋪.e0002d",
+    "牧場.e00033",
+    "修道院.e00032"
+  ],
+  "ContainedObjects_path": "TownLocations.02870b",
+  "GUID": "02870b",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Town Locations",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

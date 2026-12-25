@@ -1,0 +1,16 @@
+{
+  "ContainedObjects_order": [
+    "BloodCultists.e00023",
+    "老查爾斯·沃爾科特.e00022"
+  ],
+  "ContainedObjects_path": "BloodMagus.e00024",
+  "GUID": "e00024",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Blood Magus",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

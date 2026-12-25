@@ -1,0 +1,23 @@
+{
+  "CardID": 3367900,
+  "CustomDeck": {
+    "33679": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16622093893600473676/0266B0ABDA3D1B5B011161875256F79F2C50AA16/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16152976358422919960/97264A7513657AB9E4CF3BE1C7C9C9787CB835D0/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"ade01e6e-51fc-4a8f-9e42-1592863e460e\"}",
+  "GUID": "b5340d",
+  "Name": "Card",
+  "Nickname": "救贖",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

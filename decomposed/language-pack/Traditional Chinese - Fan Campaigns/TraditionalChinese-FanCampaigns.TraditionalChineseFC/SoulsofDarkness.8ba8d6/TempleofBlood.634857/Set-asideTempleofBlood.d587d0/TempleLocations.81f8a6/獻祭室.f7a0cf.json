@@ -1,0 +1,23 @@
+{
+  "CardID": 3366102,
+  "CustomDeck": {
+    "33661": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13225617993990280806/02CF91C6D9031AD0A821A03C4A70098923EAA59B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13003037912461401512/71443408282FA2130EF54D53B110E78F104A4EE2/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"0a3b2161-0515-4c80-9ade-ab6c0249c78b\"}",
+  "GUID": "f7a0cf",
+  "Name": "Card",
+  "Nickname": "獻祭室",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

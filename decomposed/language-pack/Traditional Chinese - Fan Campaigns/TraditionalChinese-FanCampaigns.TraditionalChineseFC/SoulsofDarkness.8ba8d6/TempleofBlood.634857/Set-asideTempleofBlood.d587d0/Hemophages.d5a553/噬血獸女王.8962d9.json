@@ -1,0 +1,22 @@
+{
+  "CardID": 3366001,
+  "CustomDeck": {
+    "33660": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11084168588648751760/D23DB9A9BC47538314700260742E91C9EF6431F1/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"c42bf090-2dd9-49fb-934e-49668b643020\"}",
+  "GUID": "8962d9",
+  "Name": "Card",
+  "Nickname": "噬血獸女王",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

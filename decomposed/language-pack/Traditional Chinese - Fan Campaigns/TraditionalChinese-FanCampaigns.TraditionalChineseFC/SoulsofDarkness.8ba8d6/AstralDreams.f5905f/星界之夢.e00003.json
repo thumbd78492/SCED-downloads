@@ -1,0 +1,23 @@
+{
+  "CardID": 3359501,
+  "CustomDeck": {
+    "33595": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17396782310888326078/7AA7B0CAFD58D3AEDA7927A5ED7B4FF372E8AC72/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12497961641629099185/6B48CB9E879249B11263AA3BE3DB2CFEB4D83463/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"42b9467c-3ed5-4377-9d13-da0daf900d71\"}",
+  "GUID": "e00003",
+  "Name": "Card",
+  "Nickname": "星界之夢",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

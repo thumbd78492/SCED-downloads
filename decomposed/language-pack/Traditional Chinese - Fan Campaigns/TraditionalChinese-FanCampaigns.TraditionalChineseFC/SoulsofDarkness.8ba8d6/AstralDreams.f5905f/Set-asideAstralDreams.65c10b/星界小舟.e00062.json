@@ -1,0 +1,23 @@
+{
+  "CardID": 3359300,
+  "CustomDeck": {
+    "33593": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/WmeqE0X.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14872417339134505999/06F2B53CDA86E7D8FABE97012330320E0D3F51AA/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"2902fe27-dbc2-40d2-b579-cc7fe12c9161\"}",
+  "GUID": "e00062",
+  "Name": "Card",
+  "Nickname": "星界小舟",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

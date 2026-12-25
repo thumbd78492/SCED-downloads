@@ -1,0 +1,24 @@
+{
+  "CardID": 3357801,
+  "CustomDeck": {
+    "33578": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14915023656119734492/E51D3216C056DBB072BE5565F12FAC00566E13D2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16677728162078810695/FF0CCD64E9A31F5B68E79772E6D5162694C74F5C/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"4e088498-f073-466d-917c-cf2fcac817b3\"}",
+  "GUID": "e00004",
+  "Name": "Card",
+  "Nickname": "未知的恐懼",
+  "SidewaysCard": true,
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

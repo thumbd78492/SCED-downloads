@@ -1,0 +1,22 @@
+{
+  "CardID": 3364704,
+  "CustomDeck": {
+    "33647": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13980206336637236002/6B5055E159C54222934332F7E60BA3A6B365693D/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"5a87915d-4bf3-40f7-8372-262a1d4eb976\"}",
+  "GUID": "3709e8",
+  "Name": "Card",
+  "Nickname": "血管迷走性昏厥",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

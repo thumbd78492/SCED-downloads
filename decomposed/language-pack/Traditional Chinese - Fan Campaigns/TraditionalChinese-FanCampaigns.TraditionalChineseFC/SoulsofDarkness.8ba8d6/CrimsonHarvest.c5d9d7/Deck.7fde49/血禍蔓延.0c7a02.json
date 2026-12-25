@@ -1,0 +1,22 @@
+{
+  "CardID": 3359706,
+  "CustomDeck": {
+    "33597": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14451126181097303535/088FC327EB62C953AD80FA1CFB3455AAE5940926/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"f15eef82-3abc-40a1-83b0-e17f2c6987a2\"}",
+  "GUID": "0c7a02",
+  "Name": "Card",
+  "Nickname": "血禍蔓延",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

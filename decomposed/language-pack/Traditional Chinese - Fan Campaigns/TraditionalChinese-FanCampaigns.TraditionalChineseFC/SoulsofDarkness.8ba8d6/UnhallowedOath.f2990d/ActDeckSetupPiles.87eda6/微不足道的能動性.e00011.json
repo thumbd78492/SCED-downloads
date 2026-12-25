@@ -1,0 +1,23 @@
+{
+  "CardID": 3369700,
+  "CustomDeck": {
+    "33697": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12476068773364808303/8B43F47AD4137D0CA4D1F899EB29B1F2F7BB6B66/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14199964560667632230/E4B0E59979B3B599177B965DB4367BB498F96B08/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"b6f72981-2069-4679-a2ce-77c74be35398\"}",
+  "GUID": "e00011",
+  "Name": "Card",
+  "Nickname": "微不足道的能動性",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

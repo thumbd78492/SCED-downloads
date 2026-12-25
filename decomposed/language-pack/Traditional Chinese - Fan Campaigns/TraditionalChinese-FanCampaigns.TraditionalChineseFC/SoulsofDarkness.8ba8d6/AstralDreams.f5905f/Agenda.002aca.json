@@ -1,0 +1,41 @@
+{
+  "ContainedObjects_order": [
+    "聯結點衰弱.e00007",
+    "不速的注視.e00006",
+    "被追獵.e00005",
+    "未知的恐懼.e00004",
+    "迷途.67204f",
+    "無力自保.e00002",
+    "降靈會.fbfd93"
+  ],
+  "ContainedObjects_path": "Agenda.002aca",
+  "CustomDeck": {
+    "33578": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14915023656119734492/E51D3216C056DBB072BE5565F12FAC00566E13D2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16677728162078810695/FF0CCD64E9A31F5B68E79772E6D5162694C74F5C/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3357803,
+    3357800,
+    3357804,
+    3357801,
+    3357805,
+    3357802,
+    3357806
+  ],
+  "GUID": "002aca",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Agenda",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

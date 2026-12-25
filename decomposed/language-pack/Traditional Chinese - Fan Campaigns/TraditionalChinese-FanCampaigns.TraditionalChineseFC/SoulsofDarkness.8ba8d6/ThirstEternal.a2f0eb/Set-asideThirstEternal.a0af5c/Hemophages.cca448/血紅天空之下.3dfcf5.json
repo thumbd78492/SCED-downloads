@@ -1,0 +1,22 @@
+{
+  "CardID": 3367102,
+  "CustomDeck": {
+    "33671": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15162575569322843904/D23DB9A9BC47538314700260742E91C9EF6431F1/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"14a5c57d-ceb5-4297-a616-3ca95739f03d\"}",
+  "GUID": "3dfcf5",
+  "Name": "Card",
+  "Nickname": "血紅天空之下",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

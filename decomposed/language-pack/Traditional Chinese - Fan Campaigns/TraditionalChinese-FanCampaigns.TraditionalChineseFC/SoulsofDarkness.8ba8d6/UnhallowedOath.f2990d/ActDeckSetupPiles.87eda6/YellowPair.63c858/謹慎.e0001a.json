@@ -1,0 +1,23 @@
+{
+  "CardID": 3369301,
+  "CustomDeck": {
+    "33693": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12429835885555208052/F3DFDDD9C374FC2C3C537667D67E0FE1428EB039/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15748547628979086988/865F5D82EF90AD7B46FB897FCD7271CCAF3A34E7/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"41a2abf1-0efe-4b52-ad11-2c080bcaf9aa\"}",
+  "GUID": "e0001a",
+  "Name": "Card",
+  "Nickname": "謹慎",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

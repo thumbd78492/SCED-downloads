@@ -1,0 +1,68 @@
+{
+  "ContainedObjects_order": [
+    "格里戈雷醫生.e00046",
+    "斯特里戈伊.e00054",
+    "黑暗中的閃光.e00048",
+    "高度警戒.e00049",
+    "黑暗中的閃光.e00047",
+    "黑暗徵兆.2eb8ff",
+    "血梟.e0004d",
+    "高度警戒.e0004a",
+    "黑暗徵兆.c9141e",
+    "清醒惡夢.e00050",
+    "約蘭達修女.e0004c",
+    "清醒惡夢.e0004f",
+    "斯特里戈伊.e00053",
+    "斯特里戈伊.e00052",
+    "血梟.e0004e",
+    "背誓者.e0004b",
+    "棄職而去.e00045"
+  ],
+  "ContainedObjects_path": "Night.e00051",
+  "CustomDeck": {
+    "33702": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15804910100763053601/7243E5F1C775A42B289E74613212C5081AEBF4B7/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    },
+    "33703": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10995359199397576432/BDFF874799679C8B0D982C19E71601D19C219887/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3370201,
+    3370200,
+    3370303,
+    3370302,
+    3370303,
+    3370304,
+    3370300,
+    3370302,
+    3370304,
+    3370203,
+    3370204,
+    3370203,
+    3370200,
+    3370200,
+    3370301,
+    3370205,
+    3370202
+  ],
+  "GUID": "e00051",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Night",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

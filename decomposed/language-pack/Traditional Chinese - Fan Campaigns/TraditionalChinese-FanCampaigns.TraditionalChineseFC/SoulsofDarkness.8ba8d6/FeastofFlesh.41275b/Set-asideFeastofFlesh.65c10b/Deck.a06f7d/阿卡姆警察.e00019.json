@@ -1,0 +1,22 @@
+{
+  "CardID": 3361900,
+  "CustomDeck": {
+    "33619": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11670777226818862253/8503DBA20795006FEEA52F0B40AF8B5F6A93E806/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"59807e0b-2716-4ab5-a134-89237c1ad30c\"}",
+  "GUID": "e00019",
+  "Name": "Card",
+  "Nickname": "阿卡姆警察",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

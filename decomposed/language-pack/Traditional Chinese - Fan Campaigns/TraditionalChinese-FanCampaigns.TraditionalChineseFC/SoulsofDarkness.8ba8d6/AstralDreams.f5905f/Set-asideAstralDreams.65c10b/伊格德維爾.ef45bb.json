@@ -1,0 +1,23 @@
+{
+  "CardID": 3359100,
+  "CustomDeck": {
+    "33591": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9865227823211209395/088A75A6915225247A2046A81855436377E46C9B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9480202438053963541/6FEE41EB9BFCB353052D77FDD1579793B4048C87/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"2d6befb0-c06c-49c5-bad9-ef5eb88e816e\"}",
+  "GUID": "ef45bb",
+  "Name": "Card",
+  "Nickname": "伊格德維爾",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

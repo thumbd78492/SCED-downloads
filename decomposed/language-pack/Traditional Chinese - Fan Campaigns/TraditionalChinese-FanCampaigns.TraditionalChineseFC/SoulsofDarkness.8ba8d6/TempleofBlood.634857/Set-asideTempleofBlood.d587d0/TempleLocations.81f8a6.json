@@ -1,0 +1,18 @@
+{
+  "ContainedObjects_order": [
+    "烏夫哈什祭壇.2aedc5",
+    "聖堂內室.c3f133",
+    "獻祭室.f7a0cf",
+    "猩紅暗影.3527db"
+  ],
+  "ContainedObjects_path": "TempleLocations.81f8a6",
+  "GUID": "81f8a6",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Temple Locations",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

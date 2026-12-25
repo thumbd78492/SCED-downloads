@@ -1,0 +1,23 @@
+{
+  "CardID": 3365202,
+  "CustomDeck": {
+    "33652": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11032969303382816863/CAEC966469EAF07B4C3A5744F4A88CF57739A863/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16406236842651265631/A95F6FCCEFCB8657BD5CCC2DF6226CAD30B26C85/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"0155e80f-a793-4ddd-bf0c-7014b74d6acd\"}",
+  "GUID": "e0003d",
+  "Name": "Card",
+  "Nickname": "倉庫",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3360004,
+  "CustomDeck": {
+    "33600": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15897577413223381416/0D9059CCB1833364B101884A97FA2C18B2BD4BAE/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"99a5b109-64d8-40ac-9907-1f38a2b7cd58\"}",
+  "GUID": "e0001c",
+  "Name": "Card",
+  "Nickname": "幽冥異形",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

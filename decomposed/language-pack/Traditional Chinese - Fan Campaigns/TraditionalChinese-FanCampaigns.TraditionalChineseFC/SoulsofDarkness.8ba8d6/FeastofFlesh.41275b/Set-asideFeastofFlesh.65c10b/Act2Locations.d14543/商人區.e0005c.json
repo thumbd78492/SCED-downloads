@@ -1,0 +1,23 @@
+{
+  "CardID": 3361301,
+  "CustomDeck": {
+    "33613": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14872846186581125252/77D1CF90A866BF57DFEE0EAD349D7A634D7F3862/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15701147195934716551/A64C54E4AEA5E167F694B2AC9B0FB591ADEDC515/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"4525e46a-b31b-4fb6-8bf0-ed916f897ea8\"}",
+  "GUID": "e0005c",
+  "Name": "Card",
+  "Nickname": "商人區",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

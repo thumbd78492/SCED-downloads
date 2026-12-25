@@ -1,0 +1,42 @@
+{
+  "ContainedObjects_order": [
+    "愛麗絲·沃爾科特.e00002",
+    "亞伯特·亨尼格.5cc551",
+    "Deck.079218",
+    "Deck.f08322",
+    "Deck.fe4371",
+    "Deck.29eda0",
+    "西格馬爾.e00023",
+    "伊格德維爾.ef45bb",
+    "亞莫斯.e00025",
+    "尚·奧爾福.e00002",
+    "霍魯特庫爾.e00024",
+    "阿克利菲爾.8997e3",
+    "占卜師.8f8b15",
+    "另有他法.e00002",
+    "Deck.962072",
+    "Deck.31c640",
+    "Deck.a8f14b",
+    "星界小舟.e00062",
+    "守誓者.a7af09",
+    "教師女巫集會.e00022",
+    "Locations.d14543"
+  ],
+  "ContainedObjects_path": "Set-asideAstralDreams.65c10b",
+  "CustomMesh": {
+    "DiffuseURL": "http://i.imgur.com/yVhOLYs.jpg",
+    "MaterialIndex": 1,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/764975951334964971/3078F312706FC974833ECD2A359B87FD4F283509/",
+    "NormalURL": "http://i.imgur.com/f1ogHo6.jpg",
+    "TypeIndex": 6
+  },
+  "GUID": "65c10b",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Set-aside (Astral Dreams)",
+  "Transform": {
+    "scaleX": 2,
+    "scaleY": 2,
+    "scaleZ": 2
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3359803,
+  "CustomDeck": {
+    "33598": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10163167913242757225/156257EE1F6C0B91D65E838A31BEEA18F7A06EC3/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15055136055539167032/86CF98FF484857964A3DE78F6129FC4AD78DA165/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"cbeafcda-2697-4f7f-b518-ff1afe6a3dbe\"}",
+  "GUID": "e00003",
+  "Name": "Card",
+  "Nickname": "血梟夜歌",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "奴僕狂信徒.e00013",
+    "奴僕狂徒.e00012",
+    "奴僕狂徒.e00011"
+  ],
+  "ContainedObjects_path": "Deck.119bfe",
+  "CustomDeck": {
+    "33635": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15989834231581203024/ECE4CCB99C2F94A67EA89319D85D96D949F84FE3/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3363500,
+    3363501,
+    3363501
+  ],
+  "GUID": "119bfe",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3364300,
+  "CustomDeck": {
+    "33643": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11130672497268884797/21FDA756B1D22FC6B67BDECF7FD102B2EA77F630/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10716658054007858350/C1D3E0580E1C5FD84C1A97D0BD8860DE93622F38/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"1b7921f3-c9c0-4d71-a3da-41bbf0b2bd27\"}",
+  "GUID": "61c364",
+  "Name": "Card",
+  "Nickname": "殺人了！",
+  "Transform": {
+    "scaleX": 0.714285731,
+    "scaleY": 1,
+    "scaleZ": 0.714285731
+  }
+}

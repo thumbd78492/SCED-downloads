@@ -1,0 +1,22 @@
+{
+  "CardID": 3357907,
+  "CustomDeck": {
+    "33579": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12466824134246773818/2EBB05D8DC25240981560A8B015AD9BED51366E2/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"31040d77-0841-4747-b303-8985894746ee\"}",
+  "GUID": "7c7d50",
+  "Name": "Card",
+  "Nickname": "心靈擾動",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

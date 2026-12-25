@@ -1,0 +1,22 @@
+{
+  "CardID": 3365903,
+  "CustomDeck": {
+    "33659": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15595311993224100304/42B4E97FF451E729DA3B366543B633C206910CF0/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"14b79fa9-bd44-4306-9a61-f4e97b16cb3c\"}",
+  "GUID": "9c7610",
+  "Name": "Card",
+  "Nickname": "血色迷茫",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

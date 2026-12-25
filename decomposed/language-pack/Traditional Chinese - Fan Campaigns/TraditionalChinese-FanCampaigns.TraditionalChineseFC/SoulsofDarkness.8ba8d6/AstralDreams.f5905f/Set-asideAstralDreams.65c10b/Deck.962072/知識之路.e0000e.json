@@ -1,0 +1,23 @@
+{
+  "CardID": 3358402,
+  "CustomDeck": {
+    "33584": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16994537568921810729/71A0EF73DF438F212CB5E0919731029A58CE2B96/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9369564932983437895/35BF430DBA36A825C1E8F47ADABAA75F3D33690B/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"ec30187c-3737-4912-bea8-078b9ae32139\"}",
+  "GUID": "e0000e",
+  "Name": "Card",
+  "Nickname": "知識之路",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

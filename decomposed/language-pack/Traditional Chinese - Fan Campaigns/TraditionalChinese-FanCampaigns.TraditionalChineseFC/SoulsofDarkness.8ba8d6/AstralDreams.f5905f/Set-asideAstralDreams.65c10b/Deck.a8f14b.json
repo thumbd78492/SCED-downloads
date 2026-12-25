@@ -1,0 +1,34 @@
+{
+  "ContainedObjects_order": [
+    "力量之路.e00014",
+    "權力意志.e00013",
+    "力量試煉.e00012",
+    "微不足道的能動性.e00011"
+  ],
+  "ContainedObjects_path": "Deck.a8f14b",
+  "CustomDeck": {
+    "33585": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15026156109829446321/5426D4A0470B7988D590BC30A43873E854A124DE/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14283447381387874673/BA9C41975865833F73A59865FCF2FE0B56661FB8/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3358500,
+    3358503,
+    3358501,
+    3358502
+  ],
+  "GUID": "a8f14b",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3359001,
+  "CustomDeck": {
+    "33590": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17807393459135421106/3CB2686FF177A92BD11722BCA76136361C65BBD6/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"cc69e9d9-b289-4571-9049-ec159880f3e1\"}",
+  "GUID": "e00022",
+  "Name": "Card",
+  "Nickname": "教師女巫集會",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

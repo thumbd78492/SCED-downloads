@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "阿卡姆警察.e00019",
+    "阿卡姆警察.e0001a",
+    "阿卡姆警察.e0001b"
+  ],
+  "ContainedObjects_path": "Deck.a06f7d",
+  "CustomDeck": {
+    "33619": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11670777226818862253/8503DBA20795006FEEA52F0B40AF8B5F6A93E806/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3361900,
+    3361901,
+    3361902
+  ],
+  "GUID": "a06f7d",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

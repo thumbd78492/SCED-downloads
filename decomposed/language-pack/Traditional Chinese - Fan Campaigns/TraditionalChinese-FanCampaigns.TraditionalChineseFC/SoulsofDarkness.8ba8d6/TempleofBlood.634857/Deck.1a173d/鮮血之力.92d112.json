@@ -1,0 +1,23 @@
+{
+  "CardID": 3365501,
+  "CustomDeck": {
+    "33655": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14034113434438065882/0455185FF182531590E33720C9AB90EB3DB55F01/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12137290144050576963/E250BEDA3E07C4A5F08AD64C730E3981640BCE0F/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"7b8d3f02-793a-47cd-93a8-2fd305d297c7\"}",
+  "GUID": "92d112",
+  "Name": "Card",
+  "Nickname": "鮮血之力",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

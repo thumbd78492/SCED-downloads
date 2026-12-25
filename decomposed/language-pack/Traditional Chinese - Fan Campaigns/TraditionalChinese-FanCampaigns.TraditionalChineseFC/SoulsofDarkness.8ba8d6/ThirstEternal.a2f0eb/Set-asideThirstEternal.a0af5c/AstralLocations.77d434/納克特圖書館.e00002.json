@@ -1,0 +1,23 @@
+{
+  "CardID": 3367004,
+  "CustomDeck": {
+    "33670": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/12791195573981101484/42F6372E603557D1F796698D5D2FA6851F5AE68A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14755294915640879155/667AE6A45C84A3C04BA377E1C1C2D5EF04336F97/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"6d7044e9-1d3d-49cb-ac99-ba6204f895d1\"}",
+  "GUID": "e00002",
+  "Name": "Card",
+  "Nickname": "納克特圖書館",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

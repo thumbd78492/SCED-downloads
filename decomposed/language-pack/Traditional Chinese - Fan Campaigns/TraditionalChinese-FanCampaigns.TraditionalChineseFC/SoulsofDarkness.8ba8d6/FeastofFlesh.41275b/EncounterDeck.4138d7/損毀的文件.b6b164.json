@@ -1,0 +1,22 @@
+{
+  "CardID": 3361105,
+  "CustomDeck": {
+    "33611": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18081843018657501986/7934206889D302DA41802E64ED6D2DD53156B932/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"7e0ac848-e6c3-4e4d-9fc0-f37e66aa2d75\"}",
+  "GUID": "b6b164",
+  "Name": "Card",
+  "Nickname": "損毀的文件",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

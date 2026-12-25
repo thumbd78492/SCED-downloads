@@ -1,0 +1,23 @@
+{
+  "CardID": 3365305,
+  "CustomDeck": {
+    "33653": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15042084972489940172/B0E7C1684C8FCD2224C26ACB0AE117EDE46F5440/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13872777400396055781/195319B6DBB3B4E850BB1990899FBA535CB7F82F/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"fa5fcb5d-345b-4836-b217-493cf21fd03e\"}",
+  "GUID": "e0002c",
+  "Name": "Card",
+  "Nickname": "馬格努斯·貝克",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

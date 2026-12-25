@@ -1,0 +1,22 @@
+{
+  "CardID": 3365705,
+  "CustomDeck": {
+    "33657": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10618738207360771622/3A5652D8552CAE30494E09AEC47694337495C087/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"a803127d-af28-4942-a73d-aabc4c6aab80\"}",
+  "GUID": "e00039",
+  "Name": "Card",
+  "Nickname": "烏夫哈什的異教徒",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "劫案.e00007",
+    "更險惡的陰謀.e00006",
+    "年度社交盛會.e00005"
+  ],
+  "ContainedObjects_path": "Act.27a158",
+  "CustomDeck": {
+    "33642": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10441234479553676570/6CC0B97C18BAA1FADA9F3A34D8ECE2037EE0FB6D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13744666068264853989/38086246E3F4402792CDC4E6AA816FF39D315C5D/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3364200,
+    3364202,
+    3364201
+  ],
+  "GUID": "27a158",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Act",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

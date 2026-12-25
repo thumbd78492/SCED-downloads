@@ -1,0 +1,23 @@
+{
+  "CardID": 3362600,
+  "CustomDeck": {
+    "33626": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11330276419467414781/C5642C591CC5A79DE10D8415F2D11C9AF9EA5780/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11415865023033845041/2E2B890914F01C3E2B4B07EE643D078AF405AB16/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"01fef777-ff60-486b-ab89-63a76aeb1474\"}",
+  "GUID": "e00043",
+  "Name": "Card",
+  "Nickname": "城堡劇院",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CardID": 3366101,
+  "CustomDeck": {
+    "33661": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13225617993990280806/02CF91C6D9031AD0A821A03C4A70098923EAA59B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13003037912461401512/71443408282FA2130EF54D53B110E78F104A4EE2/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"d495f0b3-1a3f-40d1-8720-653f48749ee6\"}",
+  "GUID": "3527db",
+  "Name": "Card",
+  "Nickname": "猩紅暗影",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

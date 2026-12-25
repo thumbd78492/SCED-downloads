@@ -1,0 +1,23 @@
+{
+  "CardID": 3363400,
+  "CustomDeck": {
+    "33634": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/BmpntJG.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10989407700045825474/27EDCF7CFBCE61683929CDF2D8C49BAFD5AEA790/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"5f924c5e-6356-4889-9c29-a044e16b769a\"}",
+  "GUID": "e0003e",
+  "Name": "Card",
+  "Nickname": "土耳其入侵",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

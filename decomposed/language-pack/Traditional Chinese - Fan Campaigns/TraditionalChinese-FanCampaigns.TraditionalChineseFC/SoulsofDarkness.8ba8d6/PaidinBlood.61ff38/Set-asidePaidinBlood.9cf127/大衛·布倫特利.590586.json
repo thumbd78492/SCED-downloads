@@ -1,0 +1,23 @@
+{
+  "CardID": 3365100,
+  "CustomDeck": {
+    "33651": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11834771459174337033/7F161AF4A065F051612F6615B891F9302C35BE99/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14019753934099234542/DE879C7A19C5A7585193F352F78E9A7E6A67EE20/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"ef5f7864-1cab-48c1-ae5c-e2a659377b22\"}",
+  "GUID": "590586",
+  "Name": "Card",
+  "Nickname": "大衛·布倫特利",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

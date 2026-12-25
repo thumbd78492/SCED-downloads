@@ -1,0 +1,23 @@
+{
+  "CardID": 3367500,
+  "CustomDeck": {
+    "33675": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/p67l2nK.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10318750064789856124/9F83863A9B4966194D51D088736EA17696024554/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"6f8b40df-61d7-488f-b5ad-d1408ad7c14f\"}",
+  "GUID": "e00004",
+  "Name": "Card",
+  "Nickname": "吉·霍維格",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

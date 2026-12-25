@@ -1,0 +1,22 @@
+{
+  "CardID": 3364800,
+  "CustomDeck": {
+    "33648": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12506984081921131657/E6C40869C7C516AB6AE9732538C1455A1C01C192/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"4a9df713-d030-49df-b81e-c3e01854a681\"}",
+  "GUID": "24a412",
+  "Name": "Card",
+  "Nickname": "奴僕打手",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "ContainedObjects_order": [
+    "美德之路.e00008",
+    "神聖沉思錄.e00007",
+    "美德試煉.e00006",
+    "內心掙扎.e00005"
+  ],
+  "ContainedObjects_path": "Deck.31c640",
+  "CustomDeck": {
+    "33583": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11184838224031571771/B992242923D1EE5E28A1CF5B72B169C185628178/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14429719883820647253/8FE2B7BFDF38DDC7AD8EB40C239B81D8FC81A9CC/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3358302,
+    3358301,
+    3358303,
+    3358300
+  ],
+  "GUID": "31c640",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

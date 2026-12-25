@@ -1,0 +1,23 @@
+{
+  "CardID": 3364101,
+  "CustomDeck": {
+    "33641": {
+      "BackIsHidden": true,
+      "BackURL": "https://i.imgur.com/IQPdaPa.jpeg",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11645356924331056025/20FD5F4E6B294ECDE66E844E8563499EDA7F26D9/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"7251a973-7af9-4a67-b177-c0479e9a1cbc\"}",
+  "GUID": "e0000b",
+  "Name": "Card",
+  "Nickname": "警報",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

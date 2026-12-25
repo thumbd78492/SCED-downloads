@@ -1,0 +1,19 @@
+{
+  "ContainedObjects_order": [
+    "萊爾科斯.0664e5",
+    "星界空間.a4046d",
+    "星界之河.e00054",
+    "星界之河.e00055",
+    "星界之河.e00056"
+  ],
+  "ContainedObjects_path": "Locations.d14543",
+  "GUID": "d14543",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Locations",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

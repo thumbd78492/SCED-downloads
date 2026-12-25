@@ -1,0 +1,22 @@
+{
+  "CardID": 3357902,
+  "CustomDeck": {
+    "33579": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12466824134246773818/2EBB05D8DC25240981560A8B015AD9BED51366E2/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"cec19c6a-9045-4639-bdcb-08ea4464de0f\"}",
+  "GUID": "5367b9",
+  "Name": "Card",
+  "Nickname": "力量使人腐化",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

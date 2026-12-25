@@ -1,0 +1,23 @@
+{
+  "CardID": 3368700,
+  "CustomDeck": {
+    "33687": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15802960636959764697/D89FB187700892AC132626DA52F999B3F872F257/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11409111390839838323/B5436CB5FDFA8DDBE48CFF545BAB61B7E26F1ECB/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"db2fb8f1-35e4-416c-89e1-499c42b590d0\"}",
+  "GUID": "c7f3ea",
+  "Name": "Card",
+  "Nickname": "場景牌庫底部蓋卡",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

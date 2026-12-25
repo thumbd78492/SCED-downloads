@@ -1,0 +1,23 @@
+{
+  "CardID": 3370700,
+  "CustomDeck": {
+    "33707": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9830786324460483479/9B8D6B5B282E3399733201F9E5764EDEFC76A014/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11762253557297062539/CA75FDD45F8A9B8E3B8FB71F4ACA873F1472DA33/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"7e4e83f6-86d9-4ee7-85a9-f6f3318b17e6\"}",
+  "GUID": "4289c3",
+  "Name": "Card",
+  "Nickname": "旅店",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

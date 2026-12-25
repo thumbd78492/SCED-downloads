@@ -1,0 +1,22 @@
+{
+  "CardID": 3365803,
+  "CustomDeck": {
+    "33658": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18311641672513182590/C6B34D5E233ED99F719FEA5B2A8EA17E3DA90A6E/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6529e1f5-c471-49dc-9708-e4e80d48de7c\"}",
+  "GUID": "bdd1d7",
+  "Name": "Card",
+  "Nickname": "貪得無厭的邪惡",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

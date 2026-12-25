@@ -1,0 +1,23 @@
+{
+  "CardID": 3360901,
+  "CustomDeck": {
+    "33609": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15993974824205193243/61170F5485C33450A5FF7CD47BE9B198A2521E59/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17628807986341214336/4F86D342E01B92CDF555AB9348907E3D9955D578/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"60b5e005-c9e6-4be6-b8a0-af4355a8b803\"}",
+  "GUID": "3180b1",
+  "Name": "Card",
+  "Nickname": "善後小組",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

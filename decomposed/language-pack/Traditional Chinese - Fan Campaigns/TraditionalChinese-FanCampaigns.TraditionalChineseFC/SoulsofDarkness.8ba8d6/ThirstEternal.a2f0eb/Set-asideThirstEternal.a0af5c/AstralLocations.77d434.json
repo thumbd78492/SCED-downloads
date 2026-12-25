@@ -1,0 +1,20 @@
+{
+  "ContainedObjects_order": [
+    "麻薩諸塞州阿卡姆.1ac086",
+    "伊斯.d5d4d9",
+    "納克特圖書館.e00002",
+    "以太.e00005",
+    "拉萊耶.e00003",
+    "克蘇魯之墓.5a2099"
+  ],
+  "ContainedObjects_path": "AstralLocations.77d434",
+  "GUID": "77d434",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Astral Locations",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

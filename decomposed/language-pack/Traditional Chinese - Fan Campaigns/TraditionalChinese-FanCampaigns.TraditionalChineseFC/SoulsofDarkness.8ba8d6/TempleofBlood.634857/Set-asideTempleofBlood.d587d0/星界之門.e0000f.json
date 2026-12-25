@@ -1,0 +1,23 @@
+{
+  "CardID": 3366200,
+  "CustomDeck": {
+    "33662": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17021401215860545070/105223DDCD1AEC796BCCDCDE6D5E9E12CCE52036/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14018466376138652161/799BAE2B8ADEBC2C6C9CFD182250E144D2DEAB1A/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"bacf3734-72e4-4ebd-be5a-a72c82da74d7\"}",
+  "GUID": "e0000f",
+  "Name": "Card",
+  "Nickname": "星界之門",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

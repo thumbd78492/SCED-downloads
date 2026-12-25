@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "下定決心.e00005",
+    "聯結點衰弱.e00007"
+  ],
+  "ContainedObjects_path": "3G.0d23c8",
+  "CustomDeck": {
+    "33683": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9834209402156226959/0A6CC9AF8DBFF3A935C78782A069B751F43D05FD/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14002844377193014170/3916D109A8DFB944AA1F55A73E89546BE44A3DBB/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3368300,
+    3368301
+  ],
+  "GUID": "0d23c8",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "3G",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

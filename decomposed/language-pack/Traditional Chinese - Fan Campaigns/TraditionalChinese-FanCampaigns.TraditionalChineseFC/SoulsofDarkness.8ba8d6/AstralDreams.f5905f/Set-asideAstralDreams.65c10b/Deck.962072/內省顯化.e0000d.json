@@ -1,0 +1,24 @@
+{
+  "CardID": 3358400,
+  "CustomDeck": {
+    "33584": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16994537568921810729/71A0EF73DF438F212CB5E0919731029A58CE2B96/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9369564932983437895/35BF430DBA36A825C1E8F47ADABAA75F3D33690B/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"1cd925a2-95c3-4806-a4af-503ca9999c0e\"}",
+  "GUID": "e0000d",
+  "Name": "Card",
+  "Nickname": "內省顯化",
+  "SidewaysCard": true,
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3369905,
+  "CustomDeck": {
+    "33699": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18222867802626237256/8989800259A4CF0DC3912903E9D5974604022C06/",
+      "NumHeight": 2,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"8199b1f4-6ce3-4fd5-baa0-86f7f125b37a\"}",
+  "GUID": "e0003a",
+  "Name": "Card",
+  "Nickname": "睡眠不足",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -13833,6 +13833,7 @@
         "PDFUrl": "https://steamusercontent-a.akamaihd.net/ugc/15823367633603897075/BC5CAE99081675857C6BB1314796329681546D56/"
       },
       "GUID": "de8a3b",
+      "GMNotes": "{\n  \"id\": \"CG-SoulsOfDarkness\",\n  \"type\": \"CampaignGuide\"\n}",
       "Hands": false,
       "HideWhenFaceDown": false,
       "Name": "Custom_PDF",

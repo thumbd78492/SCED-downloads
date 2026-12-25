@@ -1,0 +1,22 @@
+{
+  "CardID": 3360300,
+  "CustomDeck": {
+    "33603": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14873063093559940576/D28C508B8F65ADBCC131FBBDAE6BD27046554F10/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"6ee23a82-fe66-4a0f-8f49-0115d4638273\"}",
+  "GUID": "65312c",
+  "Name": "Card",
+  "Nickname": "昔日盟友",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

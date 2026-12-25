@@ -1,0 +1,23 @@
+{
+  "CardID": 3368201,
+  "CustomDeck": {
+    "33682": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15655745923889963434/BFADDC60FEB9ADC730A87B1E2E8DD133545DAE0D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12108065893754626850/64B510D216CBBED694AE6D6CA4640748D34E0B63/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"36e1070a-012d-4041-8efb-49c5afc039ca\"}",
+  "GUID": "e0000c",
+  "Name": "Card",
+  "Nickname": "真誠",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

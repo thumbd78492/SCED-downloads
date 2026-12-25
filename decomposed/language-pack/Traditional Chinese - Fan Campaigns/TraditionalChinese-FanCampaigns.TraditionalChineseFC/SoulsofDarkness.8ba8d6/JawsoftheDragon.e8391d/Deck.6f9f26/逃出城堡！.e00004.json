@@ -1,0 +1,23 @@
+{
+  "CardID": 3363102,
+  "CustomDeck": {
+    "33631": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11288429271302388388/D708D8556A1AC0E17F8ED5A3B7971BA40A3A4706/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/17858445387501900523/6CB71360CC1A47C292FE888E60DC6BD861225157/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"68dd0cd0-618b-4fa9-b21e-0159b879681f\"}",
+  "GUID": "e00004",
+  "Name": "Card",
+  "Nickname": "逃出城堡！",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

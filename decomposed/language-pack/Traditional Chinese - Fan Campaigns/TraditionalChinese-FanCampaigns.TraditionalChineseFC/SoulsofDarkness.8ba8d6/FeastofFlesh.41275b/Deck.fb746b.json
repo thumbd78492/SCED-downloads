@@ -1,0 +1,32 @@
+{
+  "ContainedObjects_order": [
+    "阻止儀式.becf5f",
+    "串聯線索.d08665",
+    "犯罪現場.37831d"
+  ],
+  "ContainedObjects_path": "Deck.fb746b",
+  "CustomDeck": {
+    "33610": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14591457002453898335/11DEF6C1E4075D714834BAE1AF65030F5FF5F2FA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12903604386960899841/59B7975743F0DE588181D029ABAACF580F57B3E9/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3361002,
+    3361000,
+    3361001
+  ],
+  "GUID": "fb746b",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7143843,
+    "scaleY": 1,
+    "scaleZ": 0.7143843
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ContainedObjects_order": [
+    "亞伯特·亨尼格.66e571",
+    "愛麗絲·沃爾科特.e00003",
+    "Deck.402b6c",
+    "暗巷.e0003f",
+    "後巷.e0003e",
+    "大衛·布倫特利.590586",
+    "布倫特利員工鑰匙.e00005",
+    "勁爆八卦.e00004",
+    "Deck.da4cb7"
+  ],
+  "ContainedObjects_path": "Set-asidePaidinBlood.9cf127",
+  "CustomMesh": {
+    "DiffuseURL": "http://i.imgur.com/yVhOLYs.jpg",
+    "MaterialIndex": 1,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/764975951334964971/3078F312706FC974833ECD2A359B87FD4F283509/",
+    "NormalURL": "http://i.imgur.com/f1ogHo6.jpg",
+    "TypeIndex": 6
+  },
+  "GUID": "9cf127",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Set-aside (Paid in Blood)",
+  "Transform": {
+    "scaleX": 2,
+    "scaleY": 2,
+    "scaleZ": 2
+  }
+}

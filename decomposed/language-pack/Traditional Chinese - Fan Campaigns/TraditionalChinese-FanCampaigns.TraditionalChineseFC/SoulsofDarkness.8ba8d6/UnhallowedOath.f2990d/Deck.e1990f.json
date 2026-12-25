@@ -1,0 +1,42 @@
+{
+  "ContainedObjects_order": [
+    "啟示.e0006c",
+    "啟示.e0006b",
+    "啟示.e0006a",
+    "啟示.e00065",
+    "啟示.e00069",
+    "啟示.e00067",
+    "啟示.e00068",
+    "啟示.e00066"
+  ],
+  "ContainedObjects_path": "Deck.e1990f",
+  "CustomDeck": {
+    "33701": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13608633295818222507/A29E5A9F07B004EE3634524FF82BFDF8366A426D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15928002868449405487/9B72B4925A10E080DF3556933B6250DC95916CB4/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3370107,
+    3370106,
+    3370105,
+    3370100,
+    3370104,
+    3370102,
+    3370103,
+    3370101
+  ],
+  "GUID": "e1990f",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

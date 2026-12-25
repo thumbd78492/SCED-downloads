@@ -1,0 +1,31 @@
+{
+  "ContainedObjects_order": [
+    "慎重.e0001d",
+    "猶豫.e00017"
+  ],
+  "ContainedObjects_path": "YellowPair.9d695c",
+  "CustomDeck": {
+    "33696": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16630402016821533642/2499522124282253EB4F427206DA288126DA0FA9/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13487070869584824556/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3369600,
+    3369601
+  ],
+  "GUID": "9d695c",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Yellow Pair",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

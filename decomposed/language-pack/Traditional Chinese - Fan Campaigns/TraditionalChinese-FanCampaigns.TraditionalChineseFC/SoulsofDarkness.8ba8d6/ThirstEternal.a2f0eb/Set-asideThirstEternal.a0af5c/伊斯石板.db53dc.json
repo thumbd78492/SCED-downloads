@@ -1,0 +1,23 @@
+{
+  "CardID": 3367300,
+  "CustomDeck": {
+    "33673": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10100074399839967434/05F4FA1C1B749D616F47AA6BCDCFA05E63206563/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15196310035601146075/A09F91353044334C1EAED94A5A5F0210E67DB7B6/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"a7ad8b64-655f-4f46-9c47-7c3904c4cd8b\"}",
+  "GUID": "db53dc",
+  "Name": "Card",
+  "Nickname": "伊斯石板",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

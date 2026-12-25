@@ -1,0 +1,22 @@
+{
+  "CardID": 3359700,
+  "CustomDeck": {
+    "33597": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14451126181097303535/088FC327EB62C953AD80FA1CFB3455AAE5940926/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"81aa36cd-78c0-4bc3-b45e-6d8193782250\"}",
+  "GUID": "addd63",
+  "Name": "Card",
+  "Nickname": "烏夫哈什的飢渴",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/959719855119695911/931B9829687A20F4DEADB36DA57B7E6D76792231/",
+        "Name": "dunwich_back",
+        "Size": 7.4
+      },
+      "Transform": {
+        "posX": -0.002,
+        "posY": -0.09,
+        "posZ": -0.003,
+        "rotX": 270,
+        "scaleX": 2.00000215,
+        "scaleY": 2.00000238,
+        "scaleZ": 2.00000262
+      }
+    }
+  ],
+  "ContainedObjects_order": [
+    "Deck.e1990f",
+    "社交推理指南.139dab",
+    "旅店.4289c3",
+    "Set-asideUnhallowedOath.65c10b",
+    "Agenda.82aa0a",
+    "ActDeckSetupPiles.87eda6",
+    "不潔誓約.e00002",
+    "Day.e00042",
+    "Night.e00051",
+    "肉鋪.e0005a",
+    "墓園.e0005b",
+    "法院.e0005c",
+    "市場.e0005e",
+    "修道院.e0005f",
+    "牧場.e00060",
+    "城鎮廣場.e00061",
+    "德拉加努利谷.e00062",
+    "口譯員.e00071"
+  ],
+  "ContainedObjects_path": "UnhallowedOath.f2990d",
+  "CustomMesh": {
+    "Convex": false,
+    "CustomShader": {
+      "FresnelStrength": 0.0,
+      "SpecularColor": {
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "SpecularIntensity": 0.0,
+      "SpecularSharpness": 2.0
+    },
+    "DiffuseURL": "https://i.ibb.co/sJy9qDL/scenario-4.png",
+    "MaterialIndex": 3,
+    "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/62583916778515333/9F0BE0C211BE3BD1725B4B855F5D3C9C0D020394/",
+    "TypeIndex": 6
+  },
+  "GUID": "f2990d",
+  "Hands": false,
+  "Name": "Custom_Model_Bag",
+  "Nickname": "Unhallowed Oath",
+  "Transform": {
+    "scaleX": 2.21,
+    "scaleY": 0.46,
+    "scaleZ": 2.42
+  }
+}

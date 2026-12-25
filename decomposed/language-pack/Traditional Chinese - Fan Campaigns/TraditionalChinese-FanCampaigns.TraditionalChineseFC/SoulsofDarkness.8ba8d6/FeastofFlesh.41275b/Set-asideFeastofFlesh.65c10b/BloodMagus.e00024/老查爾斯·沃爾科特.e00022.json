@@ -1,0 +1,22 @@
+{
+  "CardID": 3361700,
+  "CustomDeck": {
+    "33617": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13565465196480215407/70DB16298C3E37BA0BE547591A71C72E5CA6C0C7/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"5b7b94a5-cafe-49dd-bee0-3f812c675961\"}",
+  "GUID": "e00022",
+  "Name": "Card",
+  "Nickname": "老查爾斯·沃爾科特",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ContainedObjects_order": [
+    "力量之路.e0000c",
+    "力量之路.f45d2c",
+    "力量之路.9f4a73",
+    "力量之路.891b3e"
+  ],
+  "ContainedObjects_path": "Deck.f08322",
+  "CustomDeck": {
+    "33586": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940352139/A2D42E7E5C43D045D72CE5CFC907E4F886C8C690/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12350071665316479831/05CC2FA3541D49E3ED9DE1E58FC7A7773C9ABCBF/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3358600,
+    3358600,
+    3358600,
+    3358600
+  ],
+  "GUID": "f08322",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

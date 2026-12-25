@@ -1,0 +1,23 @@
+{
+  "CardID": 3364202,
+  "CustomDeck": {
+    "33642": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10441234479553676570/6CC0B97C18BAA1FADA9F3A34D8ECE2037EE0FB6D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13744666068264853989/38086246E3F4402792CDC4E6AA816FF39D315C5D/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"94c995b6-5742-4eeb-a10c-c8b442cf3960\"}",
+  "GUID": "e00006",
+  "Name": "Card",
+  "Nickname": "更險惡的陰謀",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

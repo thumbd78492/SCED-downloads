@@ -1,0 +1,23 @@
+{
+  "CardID": 3369601,
+  "CustomDeck": {
+    "33696": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16630402016821533642/2499522124282253EB4F427206DA288126DA0FA9/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13487070869584824556/D1552121228132A3B2C1F5579D0CE8E6A181AF16/",
+      "NumHeight": 1,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"c78ceefd-1f76-4fb7-ac6a-b74834fea7e7\"}",
+  "GUID": "e00017",
+  "Name": "Card",
+  "Nickname": "猶豫",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

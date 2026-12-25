@@ -1,0 +1,22 @@
+{
+  "CardID": 3362807,
+  "CustomDeck": {
+    "33628": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16520480888647943902/0527B7FEDC94089AFB4DA7D10EE201B97E720CB7/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"8ca930c8-ce1b-4429-bca4-d5bc8dc2a862\"}",
+  "GUID": "e00030",
+  "Name": "Card",
+  "Nickname": "德拉加內斯庫男僕",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

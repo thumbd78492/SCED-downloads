@@ -1,0 +1,22 @@
+{
+  "CardID": 3366805,
+  "CustomDeck": {
+    "33668": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14644121313567333776/F8A2B6E7B3EF55DA9013B66832AEFFDF21EF2C2E/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"03f0e30e-254f-4a20-a642-f09da9b93981\"}",
+  "GUID": "e00005",
+  "Name": "Card",
+  "Nickname": "布倫特利員工鑰匙",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

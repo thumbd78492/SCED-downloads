@@ -1,0 +1,23 @@
+{
+  "CardID": 3359102,
+  "CustomDeck": {
+    "33591": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/9865227823211209395/088A75A6915225247A2046A81855436377E46C9B/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9480202438053963541/6FEE41EB9BFCB353052D77FDD1579793B4048C87/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"4796caab-5ffd-4af5-8756-50088914f9e1\"}",
+  "GUID": "e00002",
+  "Name": "Card",
+  "Nickname": "尚·奧爾福",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

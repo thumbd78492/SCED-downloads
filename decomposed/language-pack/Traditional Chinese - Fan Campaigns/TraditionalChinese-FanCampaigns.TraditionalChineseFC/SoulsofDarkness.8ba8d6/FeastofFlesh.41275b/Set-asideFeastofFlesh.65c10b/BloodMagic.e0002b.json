@@ -1,0 +1,15 @@
+{
+  "ContainedObjects_order": [
+    "Deck.129d20"
+  ],
+  "ContainedObjects_path": "BloodMagic.e0002b",
+  "GUID": "e0002b",
+  "Hands": false,
+  "Name": "Bag",
+  "Nickname": "Blood Magic",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CardID": 3361603,
+  "CustomDeck": {
+    "33616": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14347997502989204048/4F731C9F8F9145EC6FA47A2F90419F6AEA82A3D9/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"a946dd2a-816e-404b-9f77-619103a82761\"}",
+  "GUID": "e00020",
+  "Name": "Card",
+  "Nickname": "潔拉汀·希根波瑟姆",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "ContainedObjects_order": [
+    "知識之路.e0000e",
+    "內省顯化.e0000d",
+    "知識試煉.e0000c",
+    "猶疑與困惑.e0000b"
+  ],
+  "ContainedObjects_path": "Deck.962072",
+  "CustomDeck": {
+    "33584": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16994537568921810729/71A0EF73DF438F212CB5E0919731029A58CE2B96/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9369564932983437895/35BF430DBA36A825C1E8F47ADABAA75F3D33690B/",
+      "NumHeight": 2,
+      "NumWidth": 2,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3358402,
+    3358400,
+    3358403,
+    3358401
+  ],
+  "GUID": "962072",
+  "Hands": false,
+  "Name": "Deck",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}

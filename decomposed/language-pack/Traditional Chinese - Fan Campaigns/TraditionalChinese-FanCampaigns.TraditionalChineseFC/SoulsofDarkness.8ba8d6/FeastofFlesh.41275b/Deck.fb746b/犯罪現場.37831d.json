@@ -1,0 +1,23 @@
+{
+  "CardID": 3361001,
+  "CustomDeck": {
+    "33610": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14591457002453898335/11DEF6C1E4075D714834BAE1AF65030F5FF5F2FA/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12903604386960899841/59B7975743F0DE588181D029ABAACF580F57B3E9/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"aa25c3ca-43f1-4311-98ce-78ba5c8fad4e\"}",
+  "GUID": "37831d",
+  "Name": "Card",
+  "Nickname": "犯罪現場",
+  "Transform": {
+    "scaleX": 0.6713847,
+    "scaleY": 1,
+    "scaleZ": 0.6713847
+  }
+}

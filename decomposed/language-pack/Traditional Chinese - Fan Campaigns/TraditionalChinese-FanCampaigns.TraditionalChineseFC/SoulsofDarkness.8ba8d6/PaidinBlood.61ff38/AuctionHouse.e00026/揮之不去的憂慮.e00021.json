@@ -1,0 +1,22 @@
+{
+  "CardID": 3364608,
+  "CustomDeck": {
+    "33646": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9372580632406367568/B349225AB6170A073377CCF6E933C901526308BA/",
+      "NumHeight": 3,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "GMNotes": "{\"id\":\"af972d04-bca6-43ad-a65b-28d370474840\"}",
+  "GUID": "e00021",
+  "Name": "Card",
+  "Nickname": "揮之不去的憂慮",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

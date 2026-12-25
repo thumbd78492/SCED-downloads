@@ -1,0 +1,38 @@
+{
+  "ContainedObjects_order": [
+    "血紅天空之下.517c62",
+    "血紅天空之下.f0d588",
+    "噬血獸女王.8962d9",
+    "噬血獸.f2c30a",
+    "噬血獸.4329d7",
+    "噬血獸.c59394"
+  ],
+  "ContainedObjects_path": "Hemophages.d5a553",
+  "CustomDeck": {
+    "33660": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/2342503777940351785/F64D8EFB75A9E15446D24343DA0A6EEF5B3E43DB/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11084168588648751760/D23DB9A9BC47538314700260742E91C9EF6431F1/",
+      "NumHeight": 1,
+      "NumWidth": 3,
+      "Type": 0
+    }
+  },
+  "DeckIDs": [
+    3366002,
+    3366002,
+    3366001,
+    3366000,
+    3366000,
+    3366000
+  ],
+  "GUID": "d5a553",
+  "Hands": false,
+  "Name": "Deck",
+  "Nickname": "Hemophages",
+  "Transform": {
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+  }
+}

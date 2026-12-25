@@ -1,0 +1,23 @@
+{
+  "CardID": 3359200,
+  "CustomDeck": {
+    "33592": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16509081784586404627/DB3A0A27F2AA80A6B55D4564CCE6CCB45D746AF7/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12392327048569940415/CFA0919BDB940D96E1B78378ADFBB7C7F737DB2F/",
+      "NumHeight": 1,
+      "NumWidth": 1,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "GMNotes": "{\"id\":\"722dd618-c0ca-4ea2-9108-caa0aab7a546\"}",
+  "GUID": "e00002",
+  "Name": "Card",
+  "Nickname": "另有他法",
+  "Transform": {
+    "scaleX": 0.7152412,
+    "scaleY": 1,
+    "scaleZ": 0.7152412
+  }
+}
